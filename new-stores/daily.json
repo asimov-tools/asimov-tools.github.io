@@ -1,0 +1,131 @@
+{
+ "tracking_since": "2026-12-07T09:37:48Z",
+ "days": [
+  {
+   "day": "2026-12-08",
+   "shopify": {
+    "live": 2028,
+    "private": 1042,
+    "new": 3089
+   },
+   "squarespace": {
+    "live": 405,
+    "private": 204,
+    "new": 613
+   },
+   "wix": {
+    "live": 381,
+    "private": 0,
+    "new": 389
+   }
+  },
+  {
+   "day": "2026-12-09",
+   "shopify": {
+    "live": 2155,
+    "private": 1204,
+    "new": 3533
+   },
+   "squarespace": {
+    "live": 426,
+    "private": 251,
+    "new": 681
+   },
+   "wix": {
+    "live": 394,
+    "private": 1,
+    "new": 400
+   }
+  },
+  {
+   "day": "2026-12-10",
+   "shopify": {
+    "live": 2212,
+    "private": 1238,
+    "new": 3494
+   },
+   "squarespace": {
+    "live": 451,
+    "private": 238,
+    "new": 697
+   },
+   "wix": {
+    "live": 451,
+    "private": 1,
+    "new": 454
+   }
+  },
+  {
+   "day": "2026-12-11",
+   "shopify": {
+    "live": 2621,
+    "private": 1215,
+    "new": 3885
+   },
+   "squarespace": {
+    "live": 580,
+    "private": 242,
+    "new": 825
+   },
+   "wix": {
+    "live": 435,
+    "private": 0,
+    "new": 437
+   }
+  },
+  {
+   "day": "2026-12-12",
+   "shopify": {
+    "live": 2623,
+    "private": 1099,
+    "new": 3734
+   },
+   "squarespace": {
+    "live": 531,
+    "private": 245,
+    "new": 779
+   },
+   "wix": {
+    "live": 320,
+    "private": 0,
+    "new": 325
+   }
+  },
+  {
+   "day": "2026-12-13",
+   "shopify": {
+    "live": 2468,
+    "private": 1182,
+    "new": 3659
+   },
+   "squarespace": {
+    "live": 611,
+    "private": 230,
+    "new": 844
+   },
+   "wix": {
+    "live": 307,
+    "private": 0,
+    "new": 308
+   }
+  },
+  {
+   "day": "2026-12-14",
+   "shopify": {
+    "live": 2713,
+    "private": 1441,
+    "new": 4184
+   },
+   "squarespace": {
+    "live": 674,
+    "private": 284,
+    "new": 962
+   },
+   "wix": {
+    "live": 458,
+    "private": 0,
+    "new": 461
+   }
+  }
+ ]
+}

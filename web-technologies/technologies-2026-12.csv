@@ -1,0 +1,2439 @@
+technology,sites,share_top100k,share_top10k,share_top1k,categories
+Open Graph,43968,0.5235,0.54039,0.55556,Miscellaneous
+HSTS,39390,0.46899,0.54307,0.61508,Security
+Cloudflare,36854,0.4388,0.36676,0.24339,CDN
+HTTP/3,30216,0.35976,0.34166,0.37831,Miscellaneous
+jQuery,24919,0.29669,0.22944,0.14683,JavaScript libraries
+Priority Hints,20208,0.2406,0.25064,0.26058,Performance
+Google Tag Manager,19868,0.23655,0.22469,0.16667,Tag managers
+PHP,18703,0.22268,0.1545,0.09392,Programming languages
+Google Font API,15642,0.18624,0.14622,0.09788,Font scripts
+PWA,15132,0.18017,0.20909,0.1627,Miscellaneous
+Nginx,14938,0.17786,0.17436,0.13624,Web servers; Reverse proxies
+Google Analytics,14428,0.17178,0.12879,0.0463,Analytics
+RSS,11430,0.13609,0.12197,0.09788,Miscellaneous
+Amazon Web Services,10985,0.13079,0.16352,0.19709,PaaS
+MySQL,10109,0.12036,0.08152,0.06349,Databases
+WordPress,9658,0.11499,0.07969,0.06217,CMS; Blogs
+Cloudflare Bot Management,8049,0.09583,0.12587,0.13624,Security
+Bootstrap,7977,0.09498,0.07445,0.04497,UI frameworks
+Amazon CloudFront,7947,0.09462,0.12087,0.1455,CDN
+Swiper,7783,0.09267,0.08176,0.06349,JavaScript libraries
+Cart Functionality,7357,0.08759,0.07737,0.07672,Ecommerce
+Apache HTTP Server,6623,0.07886,0.06044,0.03571,Web servers
+Font Awesome,6487,0.07724,0.04606,0.01984,Font scripts
+jQuery Migrate,5895,0.07019,0.04143,0.02513,JavaScript libraries
+React,5778,0.06879,0.08529,0.12037,JavaScript frameworks
+Node.js,5616,0.06687,0.06568,0.06878,Programming languages
+Cloudflare Browser Insights,5580,0.06644,0.05958,0.02778,Analytics; RUM
+Yoast SEO,5441,0.06478,0.04715,0.03836,SEO; WordPress plugins
+cdnjs,5319,0.06333,0.04362,0.01852,CDN
+jsDelivr,5273,0.06278,0.04496,0.0172,CDN
+Webpack,4482,0.05336,0.05581,0.06481,Miscellaneous
+Varnish,3521,0.04192,0.058,0.07011,Caching
+Amazon S3,3316,0.03948,0.0474,0.07143,CDN
+reCAPTCHA,3211,0.03823,0.02924,0.02381,Security
+Microsoft ASP.NET,3105,0.03697,0.01876,0.00926,Web frameworks
+Next.js,3020,0.03596,0.03655,0.03968,JavaScript frameworks; Web frameworks
+Akamai,2948,0.0351,0.06836,0.09656,CDN
+Google Hosted Libraries,2919,0.03475,0.03107,0.02513,CDN
+OneTrust,2807,0.03342,0.04935,0.06217,Cookie compliance
+Slick,2781,0.03311,0.02449,0.00794,JavaScript libraries
+Java,2660,0.03167,0.04216,0.04894,Programming languages
+Google Publisher Tag,2654,0.0316,0.0385,0.01455,Advertising
+Google AdSense,2488,0.02962,0.01694,0.00132,Advertising
+Vue.js,2426,0.02888,0.02937,0.03042,JavaScript frameworks
+YouTube,2235,0.02661,0.02169,0.01455,Video players
+jQuery UI,2184,0.026,0.01925,0.00397,JavaScript libraries
+Drupal,2105,0.02506,0.02473,0.01587,CMS
+Akamai Bot Manager,2102,0.02503,0.05081,0.07407,Security
+WordPress Block Editor,2046,0.02436,0.01937,0.02249,Page builders
+Adobe Fonts,1992,0.02372,0.01767,0.00661,Font scripts
+jQuery CDN,1932,0.023,0.01182,0.00794,CDN
+PayPal,1910,0.02274,0.0173,0.02381,Payment processors
+LiteSpeed,1852,0.02205,0.01145,0.00397,Web servers
+OWL Carousel,1828,0.02176,0.0117,0.00397,JavaScript libraries
+Google Ads,1803,0.02147,0.01621,0.00661,Advertising
+Typekit,1739,0.02071,0.01523,0.00661,Font scripts
+Envoy,1724,0.02053,0.03278,0.06349,Reverse proxies
+Google Cloud,1709,0.02035,0.0279,0.03307,IaaS
+WhatsApp Business Chat,1670,0.01988,0.00804,0.00529,Live chat
+Vercel,1651,0.01966,0.02145,0.0291,PaaS
+Max Mega Menu,1624,0.01934,0.01267,0.01058,Widgets; WordPress plugins
+Yoast SEO Premium,1605,0.01911,0.01681,0.01455,SEO
+LiteSpeed Cache,1555,0.01851,0.01109,0.00397,Caching; WordPress plugins
+Litespeed Cache,1546,0.01841,0.01097,0.00397,Caching; WordPress plugins
+Modernizr,1522,0.01812,0.01279,0.00926,JavaScript libraries
+Linkedin Ads,1494,0.01779,0.01974,0.02249,Advertising
+Nuxt.js,1487,0.0177,0.01621,0.01984,JavaScript frameworks; Web frameworks; Web servers; Static site generator
+Google Cloud CDN,1480,0.01762,0.02291,0.02646,CDN
+Popper,1469,0.01749,0.01109,0.00661,Miscellaneous
+Windows Server,1444,0.01719,0.00597,0.0,Operating systems
+IIS,1428,0.017,0.00585,0.0,Web servers
+Unpkg,1416,0.01686,0.01279,0.00794,CDN
+Lucide,1411,0.0168,0.0145,0.00926,Font scripts
+Elementor,1386,0.0165,0.0078,0.00397,Page builders; WordPress plugins
+Ubuntu,1367,0.01628,0.00853,0.00397,Operating systems
+Adobe Experience Manager,1331,0.01585,0.02876,0.03968,CMS
+Site Kit,1245,0.01482,0.00743,0.00397,Analytics; WordPress plugins
+Azure,1228,0.01462,0.01292,0.02116,PaaS
+RankMath SEO,1224,0.01457,0.00731,0.00265,WordPress plugins; SEO
+Module Federation,1214,0.01445,0.01596,0.02381,Miscellaneous
+Shopify,1141,0.01359,0.00305,0.00529,Ecommerce; CMS
+Webflow,1124,0.01338,0.01401,0.0172,Page builders; CMS
+OpenResty,1115,0.01328,0.01633,0.01058,Web servers
+Lightbox,1105,0.01316,0.00634,0.00265,JavaScript libraries
+Contact Form 7,1087,0.01294,0.00707,0.00397,WordPress plugins; Form builders
+WP Rocket,1019,0.01213,0.00634,0.00529,Caching; WordPress plugins
+Emotion,1011,0.01204,0.01791,0.02116,JavaScript frameworks; Development
+Animate.css,1008,0.012,0.00512,0.00132,UI frameworks
+WP Engine,937,0.01116,0.00987,0.0119,PaaS; Hosting
+imagesLoaded,906,0.01079,0.00512,0.0,JavaScript libraries
+Astro,895,0.01066,0.01084,0.01587,Static site generator; JavaScript frameworks
+Alpine.js,889,0.01058,0.01024,0.0119,JavaScript frameworks
+styled-components,882,0.0105,0.01694,0.02249,JavaScript frameworks; Development
+Amazon ALB,879,0.01047,0.0095,0.00529,Load balancers
+Fastly,853,0.01016,0.01133,0.01058,CDN
+Express,830,0.00988,0.01036,0.00926,Web frameworks; Web servers
+ZURB Foundation,823,0.0098,0.00926,0.00794,UI frameworks
+Imperva,819,0.00975,0.00841,0.00265,Security; CDN
+Cookiebot,810,0.00964,0.00487,0.00397,Cookie compliance
+Magnific Popup,805,0.00958,0.00439,0.00265,JavaScript libraries
+Google Sign-in,779,0.00928,0.01377,0.01058,Authentication
+Azure Front Door,774,0.00922,0.00926,0.01587,Load balancers
+WPML,750,0.00893,0.00804,0.01058,WordPress plugins; Translation
+CookieYes,721,0.00858,0.00475,0.00132,Cookie compliance
+Radix UI,718,0.00855,0.01048,0.00661,UI frameworks
+Underscore.js,718,0.00855,0.0067,0.00794,JavaScript libraries
+Redis,696,0.00829,0.00548,0.0,Databases
+Bootstrap Icons,688,0.00819,0.00524,0.0,Font scripts
+Linkedin Insight Tag,664,0.00791,0.0078,0.00265,Analytics
+Ruby,647,0.0077,0.00889,0.00926,Programming languages
+Osano,607,0.00723,0.00682,0.00661,Cookie compliance
+Google Maps,606,0.00722,0.00305,0.00265,Maps
+Ruby on Rails,598,0.00712,0.00829,0.00794,Web frameworks
+Moment.js,591,0.00704,0.00487,0.0,JavaScript libraries
+Contentful,584,0.00695,0.01133,0.01058,CMS
+MariaDB,578,0.00688,0.00792,0.00661,Databases
+Pantheon,576,0.00686,0.00792,0.00661,PaaS
+WOW,571,0.0068,0.00317,0.00265,JavaScript frameworks; Web frameworks; JavaScript graphics
+RequireJS,569,0.00677,0.00804,0.0119,JavaScript frameworks
+Usercentrics,555,0.00661,0.00524,0.00132,Cookie compliance
+Firebase,546,0.0065,0.00707,0.00397,Databases; Development
+Apple Pay,543,0.00647,0.00073,0.00132,Payment processors
+Select2,542,0.00645,0.00451,0.00661,JavaScript libraries
+Ahrefs,541,0.00644,0.00792,0.0119,SEO; Analytics
+DDoS-Guard,538,0.00641,0.00695,0.00397,Security
+AMP,532,0.00633,0.00451,0.00265,JavaScript frameworks
+Amazon ELB,527,0.00627,0.00548,0.00132,Load balancers
+Python,526,0.00626,0.00707,0.0119,Programming languages
+Bunny,518,0.00617,0.00548,0.00397,CDN
+AddToAny,510,0.00607,0.00512,0.00794,Widgets
+Klaviyo,500,0.00595,0.00171,0.00265,Marketing automation
+WordPress Multisite,495,0.00589,0.00755,0.00926,Hosting
+HubSpot,488,0.00581,0.00548,0.00397,Marketing automation
+Stimulus,487,0.0058,0.00719,0.0,JavaScript frameworks
+OpenSSL,484,0.00576,0.00341,0.00132,Web server extensions
+bxSlider,484,0.00576,0.00366,0.0,Photo galleries; JavaScript libraries
+BootstrapCDN,479,0.0057,0.00292,0.0,CDN
+LottieFiles,474,0.00564,0.00792,0.01058,Miscellaneous
+DataDome,470,0.0056,0.01206,0.01455,Security
+Debian,455,0.00542,0.00171,0.0,Operating systems
+W3 Total Cache,453,0.00539,0.00353,0.0,Caching; WordPress plugins
+HubSpot CMS Hub,444,0.00529,0.00512,0.00397,CMS
+FitVids.JS,442,0.00526,0.00219,0.0,Widgets; Video players
+All in One SEO Pack,440,0.00524,0.00256,0.0,SEO; WordPress plugins
+FancyBox,440,0.00524,0.00305,0.0,JavaScript libraries
+Netlify,439,0.00523,0.00792,0.00926,PaaS; CDN
+All in One SEO,432,0.00514,0.00244,0.0,SEO; WordPress plugins
+Trustpilot,430,0.00512,0.00366,0.00132,Reviews
+Laravel,429,0.00511,0.00232,0.0,Web frameworks
+OneSignal,428,0.0051,0.00341,0.0,Marketing automation; A/B Testing
+Vite,428,0.0051,0.00475,0.00397,Miscellaneous
+Naver Analytics,422,0.00502,0.00755,0.01058,Analytics
+Liveinternet,418,0.00498,0.00512,0.0,Analytics
+parallax.js,407,0.00485,0.00305,0.00265,JavaScript libraries
+Really Simple SSL & Security,400,0.00476,0.00256,0.00397,Security
+TYPO3 CMS,398,0.00474,0.00268,0.00132,CMS
+Funding Choices,394,0.00469,0.00512,0.00132,Cookie compliance
+WordPress Super Cache,391,0.00466,0.00158,0.0,Caching; WordPress plugins
+wpBakery,387,0.00461,0.00171,0.0,Page builders; WordPress plugins
+Vimeo,379,0.00451,0.00305,0.00397,Video players
+Hello Elementor,378,0.0045,0.00244,0.00132,WordPress themes
+TypeScript,378,0.0045,0.00463,0.00132,Programming languages
+Azure Edge Network,377,0.00449,0.00487,0.00265,Miscellaneous
+Sanity,373,0.00444,0.00646,0.01455,CMS
+Tengine,370,0.00441,0.00768,0.01984,Web servers
+Acquia Cloud Platform,362,0.00431,0.00573,0.00529,PaaS
+WooCommerce,357,0.00425,0.00085,0.0,Ecommerce; WordPress plugins
+Sitecore,356,0.00424,0.00256,0.0,CMS
+Taboola,355,0.00423,0.00439,0.00397,Advertising
+WordPress Site Editor,353,0.0042,0.00573,0.00794,Page builders
+Material UI,349,0.00416,0.00451,0.00661,UI frameworks
+Twitter,340,0.00405,0.0028,0.0,Widgets
+hCaptcha,337,0.00401,0.00695,0.01984,Security
+MailChimp,336,0.004,0.00195,0.0,Marketing automation; Email
+Dynatrace,333,0.00396,0.00512,0.0,Analytics
+Angular,330,0.00393,0.00426,0.00132,JavaScript frameworks
+DataTables,326,0.00388,0.00414,0.0,JavaScript libraries
+Drupal Multisite,324,0.00386,0.005,0.00132,Hosting
+Autoptimize,319,0.0038,0.00158,0.0,WordPress plugins; Performance
+Salesforce,319,0.0038,0.00207,0.0,CRM
+Django,303,0.00361,0.00414,0.00926,Web frameworks
+Salesforce Commerce Cloud,300,0.00357,0.00158,0.0,Ecommerce
+MUI,298,0.00355,0.00414,0.00661,UI frameworks
+WordPress VIP,294,0.0035,0.00573,0.00132,PaaS
+Lodash,290,0.00345,0.00439,0.00265,JavaScript libraries
+ShareThis,289,0.00344,0.00195,0.0,Widgets
+Glide.js,283,0.00337,0.00439,0.00661,JavaScript libraries
+Hostinger,283,0.00337,0.00049,0.0,Hosting
+Clipboard.js,282,0.00336,0.00268,0.00265,JavaScript libraries
+Optimizely,277,0.0033,0.00573,0.00661,A/B Testing; Personalisation
+Google Cloud Load Balancing,276,0.00329,0.00475,0.00529,Load balancers
+Gravity Forms,276,0.00329,0.00244,0.00397,WordPress plugins; Form builders
+Svelte,276,0.00329,0.00414,0.00397,JavaScript frameworks
+Plesk,275,0.00327,0.00268,0.0,Hosting panels
+SweetAlert2,273,0.00325,0.0011,0.0,JavaScript libraries
+DoubleClick for Publishers (DFP),268,0.00319,0.00305,0.00132,Advertising
+Google Web Server,264,0.00314,0.01267,0.01058,Web servers
+GitHub Pages,262,0.00312,0.0028,0.00265,PaaS
+1C-Bitrix,260,0.0031,0.00097,0.00265,CMS; Ecommerce
+Amazon Advertising,260,0.0031,0.00414,0.00132,Advertising
+Adobe Dynamic Media Classic,259,0.00308,0.00366,0.00926,Digital asset management
+Handlebars,255,0.00304,0.00329,0.00132,JavaScript frameworks
+AppNexus,254,0.00302,0.0039,0.00397,Advertising
+Slider Revolution,252,0.003,0.00122,0.0,Widgets; Photo galleries
+Wistia,250,0.00298,0.00414,0.00661,Video players
+Algolia,247,0.00294,0.00512,0.00794,Search engines
+AngularJS,245,0.00292,0.00244,0.00397,JavaScript frameworks
+Framer Sites,238,0.00283,0.00317,0.00132,CMS; Page builders
+Gatsby,236,0.00281,0.0039,0.00265,Static site generator; JavaScript frameworks
+Google Cloud Trace,236,0.00281,0.00439,0.00529,Performance
+Jetpack,235,0.0028,0.0011,0.0,WordPress plugins
+Magento,235,0.0028,0.00037,0.0,Ecommerce; CMS
+Base UI,231,0.00275,0.00512,0.00794,UI frameworks
+Headless UI,231,0.00275,0.00329,0.00794,UI frameworks
+UIKit,231,0.00275,0.00122,0.0,UI frameworks
+Cxense,226,0.00269,0.00634,0.00397,Personalisation; Segmentation
+Platform.sh,224,0.00267,0.00158,0.0,PaaS
+Alibaba Cloud CDN,221,0.00263,0.00353,0.00926,CDN
+Gravatar,218,0.0026,0.00146,0.0,Miscellaneous
+Chart.js,217,0.00258,0.0011,0.0,JavaScript graphics
+Perl,217,0.00258,0.00244,0.00397,Programming languages
+Astra,216,0.00257,0.00049,0.0,WordPress themes
+Hugo,216,0.00257,0.00439,0.00661,Static site generator
+Microsoft Advertising,214,0.00255,0.00317,0.00661,Advertising
+TablePress,210,0.0025,0.00207,0.00265,WordPress plugins
+Cloudinary,209,0.00249,0.00244,0.00397,CDN; Digital asset management
+Leaflet,209,0.00249,0.00183,0.0,Maps
+Kinsta,208,0.00248,0.0011,0.0,PaaS; Hosting
+TrustArc,207,0.00246,0.00451,0.00529,Cookie compliance
+Chosen,204,0.00243,0.00183,0.0,JavaScript frameworks; Web frameworks
+Loadable-Components,204,0.00243,0.00536,0.00794,JavaScript libraries
+Complianz,195,0.00232,0.00146,0.00265,A/B Testing; Cookie compliance; WordPress plugins
+Snowplow Analytics,194,0.00231,0.00402,0.00397,Analytics; IaaS
+Stripe,194,0.00231,0.00195,0.00265,Payment processors
+The Events Calendar,189,0.00225,0.00049,0.00132,WordPress plugins
+WP-PageNavi,188,0.00224,0.00219,0.0,WordPress plugins
+CodeIgniter,185,0.0022,0.00061,0.0,Web frameworks
+Tailwind CSS,185,0.0022,0.00097,0.0,UI frameworks
+Adjust,184,0.00219,0.00451,0.00265,Analytics
+DHL,184,0.00219,0.00158,0.0,Shipping carriers
+Divi,183,0.00218,0.00122,0.0,Page builders; WordPress themes; WordPress plugins
+Hammer.js,182,0.00217,0.00171,0.00265,JavaScript libraries
+Perfmatters,182,0.00217,0.00024,0.0,WordPress plugins; Performance
+Criteo,179,0.00213,0.00426,0.00529,Advertising; Retargeting
+Storyblok,177,0.00211,0.00146,0.00132,CMS
+Yii,177,0.00211,0.00207,0.0,Web frameworks
+GeneratePress,174,0.00207,0.00134,0.0,WordPress themes
+Crazy Egg,170,0.00202,0.00171,0.00397,Analytics
+Infinite Scroll,168,0.002,0.00049,0.0,JavaScript libraries
+C,166,0.00198,0.00146,0.00265,Programming languages
+Weglot,166,0.00198,0.00292,0.00397,Translation
+AddToAny Share Buttons,165,0.00196,0.00122,0.00529,WordPress plugins
+SvelteKit,165,0.00196,0.00232,0.0,UI frameworks
+Angie,164,0.00195,0.00146,0.00265,Web servers
+Ant Design,164,0.00195,0.00183,0.0,UI frameworks
+CentOS,164,0.00195,0.00097,0.0,Operating systems
+JuicyAds,161,0.00192,0.0028,0.0,Advertising
+Kadence WP Blocks,161,0.00192,0.00061,0.0,WordPress plugins
+Redux Framework,161,0.00192,0.00061,0.0,WordPress plugins
+Rubicon Project,161,0.00192,0.0028,0.00132,Advertising
+Calendly,158,0.00188,0.00037,0.0,Appointment scheduling
+GSAP,158,0.00188,0.00146,0.0,JavaScript frameworks
+eNamad,157,0.00187,0.00171,0.0,Miscellaneous
+prettyPhoto,155,0.00185,0.00073,0.00132,JavaScript libraries
+Imgix,154,0.00183,0.00219,0.0,CDN; Digital asset management
+Joomla,154,0.00183,0.00061,0.0,CMS
+Qualified,150,0.00179,0.0028,0.00132,Live chat; Marketing automation
+F5 Distributed Cloud Services,149,0.00177,0.00146,0.00265,PaaS
+Klarna Checkout,149,0.00177,0.0011,0.00265,Payment processors; Buy now pay later
+Zendesk Widget,149,0.00177,0.00134,0.00265,Widgets
+Alibaba Cloud Object Storage Service,148,0.00176,0.00073,0.0,IaaS
+Backbone.js,148,0.00176,0.00134,0.00397,JavaScript frameworks
+UserWay,148,0.00176,0.00134,0.00132,Accessibility
+Yotpo Reviews,148,0.00176,0.00024,0.0,Reviews
+Azure Monitor,147,0.00175,0.00244,0.00661,Analytics; Performance
+Ionicons,145,0.00173,0.00073,0.0,Font scripts
+Apple Sign-in,144,0.00171,0.00183,0.0,Authentication
+Livewire,144,0.00171,0.0011,0.0,Web frameworks; Miscellaneous
+PubMatic,144,0.00171,0.00353,0.00397,Advertising
+Sailthru,144,0.00171,0.00232,0.00265,Marketing automation; Email; Personalisation
+TrafficStars,144,0.00171,0.00426,0.00397,Advertising
+Venmo,144,0.00171,0.00049,0.00132,Payment processors
+Wagtail,143,0.0017,0.00268,0.00794,CMS
+Easy Pie Chart,142,0.00169,0.00049,0.0,JavaScript libraries
+Sucuri,142,0.00169,0.00073,0.0,CDN; Security
+MonsterInsights,141,0.00168,0.00146,0.00132,WordPress plugins; Analytics
+Zendesk,140,0.00167,0.00122,0.00265,Documentation; Issue trackers; Live chat
+WordPress Popular Posts,139,0.00165,0.00061,0.0,WordPress plugins; Widgets
+Siteimprove,137,0.00163,0.00183,0.00132,Analytics
+Tilda,135,0.00161,0.00146,0.0,CMS
+Patreon,134,0.0016,0.00146,0.00265,Widgets; Payment processors
+Ad-Shield,133,0.00158,0.00207,0.00132,Advertising
+Hostinger CDN,133,0.00158,0.00037,0.00132,CDN
+PerimeterX,133,0.00158,0.00195,0.00397,Security
+AB Tasty,132,0.00157,0.00171,0.0,A/B Testing
+iubenda,132,0.00157,0.00122,0.0,Cookie compliance
+Tealium,131,0.00156,0.00207,0.00529,Tag managers; Customer data platform
+The SEO Framework,131,0.00156,0.00122,0.0,SEO; WordPress plugins
+Microsoft Power BI,128,0.00152,0.00219,0.00132,Analytics
+Google Tag Manager for WordPress,127,0.00151,0.00085,0.00265,WordPress plugins
+crypto-js,127,0.00151,0.00085,0.0,JavaScript libraries
+Performance Lab,126,0.0015,0.00134,0.00265,WordPress plugins; Performance
+Polylang,125,0.00149,0.00024,0.0,WordPress plugins; Translation
+AOS,123,0.00146,0.0011,0.00265,JavaScript libraries
+Cookie Script,123,0.00146,0.0011,0.0,Cookie compliance
+Smart Ad Server,123,0.00146,0.00256,0.00132,Advertising
+Keen-Slider,121,0.00144,0.00195,0.0,JavaScript libraries
+Caddy,120,0.00143,0.00097,0.00132,Web servers
+Modern Image Formats,119,0.00142,0.00061,0.00132,WordPress plugins; Performance
+SweetAlert,119,0.00142,0.00037,0.0,JavaScript libraries
+Facebook Pixel,118,0.0014,0.00061,0.0,Analytics
+ArvanCloud,117,0.00139,0.00158,0.0,CDN
+Hashtag Labs,116,0.00138,0.00171,0.0,Advertising
+particles.js,116,0.00138,0.00085,0.0,JavaScript graphics
+Google Optimize,115,0.00137,0.00085,0.0,A/B Testing
+Red Hat,115,0.00137,0.00219,0.00132,Operating systems
+WP Fastest Cache,115,0.00137,0.00049,0.0,WordPress plugins; Performance
+Salesforce Interaction Studio,114,0.00136,0.00158,0.0,Personalisation; Segmentation
+SWFObject,113,0.00135,0.00049,0.0,Miscellaneous
+DigitalOcean Spaces,112,0.00133,0.00049,0.0,CDN; IaaS
+Contentstack,111,0.00132,0.00122,0.00132,CMS
+UNIX,110,0.00131,0.00097,0.0,Operating systems
+Brightspot,109,0.0013,0.00122,0.00132,CMS
+Matter.js,109,0.0013,0.00024,0.0,JavaScript libraries
+Tiny Slider,108,0.00129,0.00097,0.0,JavaScript libraries
+Google Pay,107,0.00127,0.0,0.0,Payment processors
+Draftpress HFCM,106,0.00126,0.00085,0.00132,WordPress plugins
+AddThis,105,0.00125,0.0,0.0,Widgets
+Mastercard,105,0.00125,0.0,0.0,Payment processors
+FlexSlider,104,0.00124,0.00085,0.0,Widgets
+Highlight.js,103,0.00123,0.0011,0.00132,JavaScript libraries
+XenForo,103,0.00123,0.00085,0.0,Message boards
+Cookie Notice,102,0.00121,0.00037,0.0,Cookie compliance; WordPress plugins
+Instagram Feed for WordPress,102,0.00121,0.00061,0.0,Widgets; WordPress plugins
+Integral Ad Science,102,0.00121,0.00232,0.00529,Advertising
+Leadfeeder,100,0.00119,0.00097,0.0,Analytics
+Visa,100,0.00119,0.00012,0.0,Payment processors
+TownNews,99,0.00118,0.00012,0.0,CMS
+WordPress.com,99,0.00118,0.00146,0.00265,PaaS
+Craft CMS,98,0.00117,0.00134,0.0,CMS
+Kestrel,98,0.00117,0.00097,0.00132,Web servers
+AWS WAF Captcha,97,0.00115,0.0011,0.0,Security
+ExoClick,97,0.00115,0.00183,0.0,Advertising
+American Express,96,0.00114,0.00012,0.0,Payment processors
+Amplitude,96,0.00114,0.00183,0.00132,Analytics
+Prototype,96,0.00114,0.0011,0.00132,JavaScript frameworks
+Chartbeat,95,0.00113,0.00073,0.0,Analytics
+Typed.js,95,0.00113,0.0011,0.0,JavaScript libraries
+Bunny Fonts,93,0.00111,0.00122,0.00132,Font scripts
+WPMU DEV Smush,93,0.00111,0.00049,0.0,WordPress plugins
+mobile-detect.js,93,0.00111,0.00232,0.0,JavaScript libraries
+Genesis theme,92,0.0011,0.00073,0.0,WordPress themes
+Ad Lightning,91,0.00108,0.00049,0.0,Advertising
+Beaver Builder,91,0.00108,0.00085,0.0,Page builders; WordPress plugins
+Fathom,91,0.00108,0.0011,0.0,Analytics
+Google Cloud Storage,91,0.00108,0.00183,0.00132,Miscellaneous
+Socket.io,91,0.00108,0.00061,0.00132,JavaScript frameworks
+OpenX,90,0.00107,0.0011,0.00265,Advertising
+Prismic,90,0.00107,0.00171,0.00397,CMS
+Dynamic Yield,89,0.00106,0.00061,0.0,A/B Testing; Personalisation
+EWWW Image Optimizer,89,0.00106,0.00049,0.0,WordPress plugins; Performance
+Statcounter,89,0.00106,0.00049,0.0,Analytics
+Google PageSpeed,88,0.00105,0.00097,0.0,Caching; Web server extensions; Performance
+Inertia.js,88,0.00105,0.00183,0.0,JavaScript frameworks
+Elasticsearch,87,0.00104,0.00122,0.0,Search engines
+Highcharts,87,0.00104,0.00134,0.0,JavaScript graphics
+Phusion Passenger,87,0.00104,0.00097,0.00132,Web servers
+SpeedCurve,87,0.00104,0.00232,0.00397,RUM
+Wix,87,0.00104,0.00183,0.00397,CMS; Blogs
+Zipkin,86,0.00102,0.0028,0.00661,Analytics
+DataLife Engine,85,0.00101,0.00061,0.0,CMS
+Dreamdata,85,0.00101,0.00244,0.00265,Marketing automation; Analytics
+Gemius,85,0.00101,0.00171,0.0,Analytics
+Omni CMS,85,0.00101,0.00073,0.0,CMS
+Product Hunt,85,0.00101,0.00097,0.0,Miscellaneous
+Microsoft SharePoint,83,0.00099,0.00049,0.0,CMS
+X-Clacks-Overhead,83,0.00099,0.00232,0.00794,Miscellaneous
+jQuery Mobile,83,0.00099,0.00037,0.0,Mobile frameworks
+Conditional Fields for Contact Form 7,82,0.00098,0.00097,0.0,Widgets; WordPress plugins
+Mailcheck,82,0.00098,0.00049,0.0,JavaScript libraries
+ProfilePress,81,0.00096,0.00024,0.0,WordPress plugins
+RxJS,81,0.00096,0.00219,0.00397,JavaScript frameworks
+SVG Support,81,0.00096,0.00073,0.0,WordPress plugins
+Squarespace,81,0.00096,0.00085,0.00132,CMS
+Histats,80,0.00095,0.00146,0.0,Analytics
+WP-Optimize,80,0.00095,0.00061,0.0,WordPress plugins; Performance
+wp.cloud,80,0.00095,0.00097,0.0,PaaS; Hosting
+Elementor Header & Footer Builder,79,0.00094,0.00037,0.0,WordPress plugins
+GraphQL,79,0.00094,0.00183,0.00265,Programming languages
+Microsoft HTTPAPI,79,0.00094,0.00049,0.00265,Web servers
+ReadSpeaker,79,0.00094,0.00085,0.0,Widgets
+Tablesorter,79,0.00094,0.00024,0.0,JavaScript libraries
+iGoDigital,79,0.00094,0.00024,0.0,Personalisation
+Facebook Pixel Advanced Matching,77,0.00092,0.00049,0.0,Tag managers
+FingerprintJS,77,0.00092,0.00049,0.0,JavaScript libraries; Browser fingerprinting
+Sassy Social Share,77,0.00092,0.00049,0.0,Widgets; WordPress plugins
+Oracle Dynamic Monitoring Service,76,0.0009,0.00122,0.0,Miscellaneous
+Oracle WebLogic Server,76,0.0009,0.00122,0.0,Web servers
+Microsoft Ajax Content Delivery Network,75,0.00089,0.00073,0.0,CDN
+Optimizely Content Management,75,0.00089,0.00037,0.0,CMS
+Speculative Loading,75,0.00089,0.00049,0.0,WordPress plugins; Performance
+6sense,74,0.00088,0.00122,0.00132,Marketing automation; Personalisation
+CIVIC,74,0.00088,0.00049,0.0,Cookie compliance
+Cookie Control,74,0.00088,0.00049,0.0,Cookie compliance
+Twitter typeahead.js,74,0.00088,0.00049,0.0,JavaScript libraries
+Kadence WP Kadence,73,0.00087,0.00012,0.0,WordPress themes
+MetaSlider,73,0.00087,0.00024,0.0,WordPress plugins
+Plone,73,0.00087,0.00146,0.00132,CMS
+SEOmatic,73,0.00087,0.00097,0.0,SEO
+Arkose Labs,72,0.00086,0.00232,0.0119,Security
+Brightcove,72,0.00086,0.0011,0.00265,Video players
+Dexie.js,72,0.00086,0.00049,0.0,JavaScript libraries
+Distributor,72,0.00086,0.0011,0.0,WordPress plugins
+Nativo,72,0.00086,0.00085,0.00132,Advertising
+timeago,72,0.00086,0.00097,0.00132,JavaScript libraries
+Nuxt UI,71,0.00085,0.00037,0.00132,UI frameworks
+Super Page Cache,71,0.00085,0.00024,0.0,Caching; WordPress plugins
+p5.js,71,0.00085,0.00122,0.00132,JavaScript libraries
+Bazaarvoice Reviews,70,0.00083,0.00024,0.0,Reviews
+Prebid,70,0.00083,0.00171,0.00265,Advertising
+lite-youtube-embed,69,0.00082,0.00085,0.00132,JavaScript libraries
+ElasticPress,68,0.00081,0.00122,0.0,WordPress plugins
+Essential Addons for Elementor,68,0.00081,0.00073,0.0,WordPress plugins
+Kakao,68,0.00081,0.00049,0.0,Miscellaneous
+Mediavine,68,0.00081,0.00012,0.0,Advertising
+Quantcast Measure,68,0.00081,0.00061,0.00132,Analytics
+Tippy.js,68,0.00081,0.00049,0.0,JavaScript libraries
+Amazon Associates,67,0.0008,0.00049,0.0,Affiliate programs
+MGID,67,0.0008,0.00061,0.0,Advertising
+MediaWiki,67,0.0008,0.00061,0.0,Wikis
+Workable,67,0.0008,0.00122,0.00265,Recruitment & staffing
+GeneratePress GP Premium,66,0.00079,0.00037,0.0,WordPress plugins
+JW Player,66,0.00079,0.00146,0.0,Video players
+NitroPack,66,0.00079,0.00061,0.00132,Caching; Performance
+Smart Slider 3,66,0.00079,0.00012,0.0,WordPress plugins
+EdgeOne,65,0.00077,0.00134,0.0,CDN
+GeeTest,64,0.00076,0.00097,0.00132,Security
+Smash Balloon Instagram Feed,64,0.00076,0.00024,0.0,WordPress plugins
+Download Monitor,63,0.00075,0.00073,0.00132,WordPress plugins
+Headroom.js,63,0.00075,0.00049,0.0,Widgets; JavaScript libraries
+Kilkaya,63,0.00075,0.00195,0.0,Analytics
+Newspack,63,0.00075,0.0,0.0,WordPress plugins
+Web Font Loader,63,0.00075,0.00097,0.00132,JavaScript libraries
+theTradeDesk,63,0.00075,0.00073,0.0,Advertising
+Hoefler&Co,62,0.00074,0.00049,0.0,Font scripts
+Prism,62,0.00074,0.0011,0.00529,Miscellaneous
+Coveo,61,0.00073,0.0011,0.0,Search engines; Personalisation
+DatoCMS,60,0.00071,0.00097,0.0,CMS
+Ketch,59,0.0007,0.00012,0.0,Cookie compliance
+Pure CSS,59,0.0007,0.00073,0.0,UI frameworks
+AdOcean,58,0.00069,0.00146,0.0,Advertising
+Builder.io,58,0.00069,0.0011,0.00132,CMS
+Nette Framework,58,0.00069,0.0,0.0,Web frameworks
+Sirdata,58,0.00069,0.00061,0.0,Customer data platform; Cookie compliance; Segmentation
+Sitecore Experience Edge,58,0.00069,0.00085,0.0,Caching
+Sitecore Experience Platform,58,0.00069,0.00085,0.0,CMS
+jQuery Modal,58,0.00069,0.00037,0.0,JavaScript libraries
+Etracker,57,0.00068,0.00061,0.0,Analytics; A/B Testing
+Insider,57,0.00068,0.00024,0.0,Customer data platform
+New Relic,57,0.00068,0.00134,0.00397,RUM
+Varify,57,0.00068,0.00024,0.0,A/B Testing
+Flickity,56,0.00067,0.00012,0.0,JavaScript libraries
+MathJax,56,0.00067,0.00085,0.0,JavaScript graphics
+Piano,56,0.00067,0.00158,0.00265,Personalisation
+Pingdom RUM,56,0.00067,0.00061,0.0,RUM
+Shop Pay,56,0.00067,0.0,0.0,Payment processors
+jQuery BlockUI,56,0.00067,0.00049,0.0,JavaScript libraries
+EmbedPlus,55,0.00065,0.00024,0.0,WordPress plugins
+Formidable Form,55,0.00065,0.00037,0.0,WordPress plugins; Surveys; Form builders
+Lever,55,0.00065,0.00134,0.00265,Recruitment & staffing
+Borlabs Cookie,54,0.00064,0.00012,0.0,Cookie compliance; WordPress plugins
+Clicky,54,0.00064,0.00024,0.0,Analytics
+Sentry,54,0.00064,0.00049,0.00132,Issue trackers
+Teads,54,0.00064,0.0011,0.0,Advertising
+Elfsight,53,0.00063,0.00024,0.0,Widgets
+GiveCampus,53,0.00063,0.00037,0.0,Fundraising & donations
+Izooto,53,0.00063,0.00073,0.0,Marketing automation; Widgets
+Kentico CMS,53,0.00063,0.00024,0.0,CMS
+Outbrain,53,0.00063,0.00085,0.0,Widgets; Advertising
+Three.js,53,0.00063,0.00049,0.0,JavaScript graphics
+AWIN,52,0.00062,0.00061,0.0,Affiliate programs
+Image Placeholders,52,0.00062,0.00037,0.0,WordPress plugins; Performance
+Ivory Search,52,0.00062,0.00024,0.0,WordPress plugins
+MailChimp for WordPress,52,0.00062,0.00024,0.0,WordPress plugins; Marketing automation
+OpenGSE,52,0.00062,0.0,0.0,Web servers
+SAP Customer Data Cloud Sign-in,52,0.00062,0.00049,0.0,Authentication
+Salesforce Audience Studio,52,0.00062,0.00183,0.00397,Segmentation; Customer data platform
+ThemeIsle Menu Icons,52,0.00062,0.00061,0.0,WordPress plugins
+TinyMCE,52,0.00062,0.00012,0.0,Rich text editors
+punycode,52,0.00062,0.00049,0.0,JavaScript libraries
+Genesis blocks,51,0.00061,0.00012,0.0,WordPress plugins
+Instant.Page,51,0.00061,0.00061,0.00132,JavaScript libraries; Performance
+Material Design Lite,51,0.00061,0.00049,0.00132,UI frameworks
+Rokt,51,0.00061,0.00158,0.0,Personalisation
+gunicorn,51,0.00061,0.00049,0.0,Web servers
+Axios,50,0.0006,0.00049,0.0,JavaScript libraries
+Blogger,50,0.0006,0.0,0.0,Blogs
+CookieFirst,50,0.0006,0.00037,0.0,Cookie compliance
+DNN,50,0.0006,0.00037,0.0,CMS
+LazySizes unveilhooks plugin,50,0.0006,0.00037,0.0,JavaScript libraries; Performance
+Vuetify,50,0.0006,0.00037,0.00132,UI frameworks
+spin.js,50,0.0006,0.00024,0.0,JavaScript graphics
+Bricks,49,0.00058,0.0011,0.00397,Page builders; WordPress themes
+Terminalfour,49,0.00058,0.00049,0.0,CMS
+VK Pixel,49,0.00058,0.00012,0.0,Analytics
+Amplience,48,0.00057,0.00037,0.0,CMS
+Commanders Act TagCommander,48,0.00057,0.00061,0.0,Tag managers
+DreamWeaver,48,0.00057,0.00037,0.0,Editors
+Engintron,48,0.00057,0.00024,0.0,Web server extensions
+Enquire.js,48,0.00057,0.00024,0.0,JavaScript libraries
+Ensighten,48,0.00057,0.00085,0.00132,Tag managers
+Mixitup,48,0.00057,0.00061,0.0,JavaScript libraries
+Partytown,48,0.00057,0.00037,0.0,Performance
+PushPushGo,48,0.00057,0.00073,0.0,Marketing automation
+Spotify Widgets,48,0.00057,0.00024,0.0,Widgets
+Adform,47,0.00056,0.00085,0.0,Advertising
+Apache APISIX,47,0.00056,0.00134,0.00132,Web servers
+Cloudways,47,0.00056,0.00037,0.0,PaaS
+Contentsquare,47,0.00056,0.00049,0.00132,Analytics; A/B Testing
+Lagoon,47,0.00056,0.00037,0.0,PaaS
+Oracle BlueKai,47,0.00056,0.00024,0.0,Segmentation
+Parsley.js,47,0.00056,0.00037,0.0,JavaScript libraries
+USWDS,47,0.00056,0.00134,0.0,UI frameworks
+AccuWeather,46,0.00055,0.0011,0.00132,Widgets
+Cludo,46,0.00055,0.00085,0.00132,Search engines
+DoubleClick Ad Exchange (AdX),46,0.00055,0.00012,0.0,Advertising
+MooTools,46,0.00055,0.00012,0.0,JavaScript frameworks
+Moxie,46,0.00055,0.00024,0.0,Widgets; Accessibility
+Mustache,46,0.00055,0.00024,0.0,JavaScript frameworks
+WooCommerce Subscriptions,46,0.00055,0.00012,0.0,WordPress plugins
+bowser,46,0.00055,0.00037,0.0,JavaScript libraries
+scrollreveal,46,0.00055,0.00024,0.0,JavaScript libraries
+Amazon Pay,45,0.00054,0.00024,0.0,Payment processors
+Apache Tomcat,45,0.00054,0.00037,0.0,Web servers
+Bootbox.js,45,0.00054,0.00012,0.0,JavaScript libraries
+Datadog,45,0.00054,0.00061,0.0,RUM; Analytics
+Enhanced Responsive Images,45,0.00054,0.00024,0.0,WordPress plugins; Performance
+Acquia Cloud Site Factory,44,0.00052,0.00085,0.0,Hosting
+Docusaurus,44,0.00052,0.00024,0.0,Documentation; Static site generator
+Hyva Themes,44,0.00052,0.0,0.0,Ecommerce; Ecommerce frontends
+Mars Flag,44,0.00052,0.00049,0.0,Search engines
+OptinMonster,44,0.00052,0.00012,0.0,Marketing automation
+Packery,44,0.00052,0.00049,0.0,JavaScript libraries
+ServiceNow,44,0.00052,0.00134,0.00132,Miscellaneous
+BigCommerce,43,0.00051,0.00012,0.0,Ecommerce
+Friendly Captcha,43,0.00051,0.00012,0.0,Security
+LiveIntent,43,0.00051,0.00049,0.0,Email; Advertising
+Magnolia CMS,43,0.00051,0.00037,0.0,CMS
+Spectra,43,0.00051,0.00024,0.0,WordPress plugins
+Yandex.Metrika,43,0.00051,0.00073,0.0,Analytics
+html2canvas,43,0.00051,0.00012,0.0,JavaScript libraries
+AlmaLinux,42,0.0005,0.00024,0.0,Operating systems
+Bloomreach,42,0.0005,0.00024,0.0,CMS
+Umbraco,42,0.0005,0.0,0.0,CMS
+EasyDigitalDownloads,41,0.00049,0.00085,0.0,Ecommerce; WordPress plugins
+Intelligems,41,0.00049,0.00024,0.00132,A/B Testing; Personalisation; Shopify apps
+MyFonts,41,0.00049,0.00037,0.00132,Font scripts
+Optimization Detective,41,0.00049,0.00012,0.0,WordPress plugins; Performance
+Shoplift,41,0.00049,0.00012,0.0,A/B Testing
+Akismet,40,0.00048,0.00073,0.0,WordPress plugins
+Bulma,40,0.00048,0.00049,0.0,UI frameworks
+ECharts,40,0.00048,0.00012,0.0,JavaScript graphics
+Ezoic,40,0.00048,0.0,0.0,Analytics; Advertising
+Jekyll,40,0.00048,0.00049,0.00132,Static site generator
+Popup Maker,40,0.00048,0.00012,0.0,WordPress plugins
+Gutenberg,39,0.00046,0.00085,0.00132,WordPress plugins
+Stellar.js,39,0.00046,0.00012,0.0,JavaScript libraries
+Genially,38,0.00045,0.00024,0.0,LMS
+Global-e,38,0.00045,0.00024,0.0,Cross border ecommerce
+Hydrogen,38,0.00045,0.00024,0.0,JavaScript frameworks
+Issuu,38,0.00045,0.00037,0.00132,Miscellaneous; Widgets
+SignalR,38,0.00045,0.00012,0.0,JavaScript libraries
+Tapsell,38,0.00045,0.00061,0.0,Advertising
+AdRiver,37,0.00044,0.00073,0.00132,Advertising
+Apache Traffic Server,37,0.00044,0.00232,0.00397,Web servers
+DoubleVerify,37,0.00044,0.00122,0.00397,Advertising; Analytics
+HTTP/2,37,0.00044,0.00049,0.0,Miscellaneous
+Pinterest,37,0.00044,0.00012,0.0,Widgets
+Plaid,37,0.00044,0.00061,0.00661,Payment processors; Miscellaneous
+Recruitee,37,0.00044,0.00037,0.0,Recruitment & staffing
+a3 Lazy Load,37,0.00044,0.00037,0.0,WordPress plugins; Performance
+Awesomplete,36,0.00043,0.00012,0.0,Search engines
+ContentViews,36,0.00043,0.00012,0.0,Widgets; WordPress plugins
+FlipClock.js,36,0.00043,0.0,0.0,JavaScript graphics; JavaScript libraries
+GoDaddy Website Builder,36,0.00043,0.00037,0.0,CMS
+Jetpack Boost,36,0.00043,0.00012,0.0,WordPress plugins
+Pagely,36,0.00043,0.00049,0.00132,PaaS; Hosting
+Powerful Form,36,0.00043,0.0,0.0,Form builders
+Securiti,36,0.00043,0.00024,0.00132,Security
+Simpli.fi,36,0.00043,0.00012,0.0,Advertising
+script.aculo.us,36,0.00043,0.00024,0.00132,JavaScript libraries
+33Across,35,0.00042,0.00024,0.0,Advertising
+Blitz,35,0.00042,0.00049,0.0,Performance
+Broadstreet,35,0.00042,0.0,0.0,Advertising
+GOV.UK Frontend,35,0.00042,0.00085,0.00265,UI frameworks
+PixelYourSite,35,0.00042,0.0,0.0,WordPress plugins; Analytics
+Silktide,35,0.00042,0.00012,0.0,Accessibility
+sidr,35,0.00042,0.00037,0.0,JavaScript libraries
+EmbedPress,34,0.0004,0.00049,0.0,Widgets; WordPress plugins
+Eskimi,34,0.0004,0.00061,0.0,Advertising
+Kameleoon,34,0.0004,0.00073,0.00132,A/B Testing
+RD Station,34,0.0004,0.00012,0.0,Marketing automation
+Skimlinks,34,0.0004,0.00037,0.0,Affiliate programs
+Tencent QQ,34,0.0004,0.0,0.0,Live chat
+Ultimate Addons for Elementor,34,0.0004,0.00012,0.0,WordPress plugins
+i-mobile,34,0.0004,0.00037,0.0,Advertising
+mod_perl,34,0.0004,0.00061,0.00132,Web server extensions
+Age Gate,33,0.00039,0.00024,0.0,WordPress plugins
+Blocksy,33,0.00039,0.00012,0.0,WordPress themes
+Bombora,33,0.00039,0.00061,0.00529,Customer data platform
+Dynamic Conditions,33,0.00039,0.00024,0.0,Widgets; WordPress plugins
+Fluent Forms,33,0.00039,0.0,0.0,WordPress plugins; Form builders
+GoCache,33,0.00039,0.00012,0.0,CDN
+Gravitec,33,0.00039,0.0,0.0,Widgets
+Helix Ultimate,33,0.00039,0.0,0.0,Web frameworks
+Materialize CSS,33,0.00039,0.00073,0.0,UI frameworks
+OceanWP,33,0.00039,0.00012,0.0,WordPress themes
+RackCache,33,0.00039,0.00049,0.0,Caching
+Application Request Routing,32,0.00038,0.00049,0.0,Load balancers
+Baidu Analytics (百度统计),32,0.00038,0.00049,0.0,Analytics
+Basic,32,0.00038,0.00037,0.0,Security
+D3,32,0.00038,0.00049,0.0,JavaScript graphics
+Image Prioritizer,32,0.00038,0.00012,0.0,WordPress plugins; Performance
+Intercom,32,0.00038,0.00024,0.0,Live chat; CRM
+Mapbox GL JS,32,0.00038,0.0,0.0,Maps
+SiteOrigin Page Builder,32,0.00038,0.00024,0.0,WordPress plugins; Page builders
+TrustedSite,32,0.00038,0.00024,0.0,Security
+Yottaa,32,0.00038,0.00012,0.0,Tag managers; A/B Testing; Performance
+waitForImages,32,0.00038,0.00024,0.00132,JavaScript libraries
+Admiral,31,0.00037,0.00049,0.0,Miscellaneous
+AppDynamics,31,0.00037,0.00049,0.0,Analytics; RUM
+BugSnag,31,0.00037,0.00049,0.0,Analytics; Issue trackers
+CNZZ,31,0.00037,0.00049,0.0,Analytics
+Constant Contact,31,0.00037,0.0,0.0,Marketing automation; Email
+DataGrail,31,0.00037,0.0011,0.0,Security
+FirstPromoter,31,0.00037,0.00024,0.0,Affiliate programs
+Froala Editor,31,0.00037,0.00037,0.0,Rich text editors
+ImageKit,31,0.00037,0.00012,0.0,CDN; Digital asset management
+Marketo Forms,31,0.00037,0.00073,0.0,Widgets; Form builders
+MaxMind,31,0.00037,0.00037,0.0,Geolocation; Browser fingerprinting
+UptimeRobot,31,0.00037,0.00037,0.0,Issue trackers
+VTEX,31,0.00037,0.0,0.0,Ecommerce
+iCheck,31,0.00037,0.00037,0.0,JavaScript libraries
+jQuery-pjax,31,0.00037,0.00024,0.0,Mobile frameworks
+ActiveCampaign,30,0.00036,0.00012,0.0,Marketing automation; Email
+KaTeX,30,0.00036,0.00037,0.00132,JavaScript graphics
+Kontent.ai,30,0.00036,0.00012,0.0,CMS
+Magnite,30,0.00036,0.0,0.0,Advertising
+Render,30,0.00036,0.00012,0.0,PaaS
+Semantic UI,30,0.00036,0.00012,0.0,UI frameworks
+SpotX,30,0.00036,0.0,0.0,Advertising
+WooCommerce PayPal Payments,30,0.00036,0.00012,0.0,WordPress plugins
+Zoho,30,0.00036,0.00037,0.0,CRM
+bun,30,0.00036,0.00012,0.0,Programming languages
+Apple MapKit JS,29,0.00035,0.00146,0.00661,Maps
+BambooHR,29,0.00035,0.00024,0.0,Recruitment & staffing
+Chatbase,29,0.00035,0.0,0.0,Live chat
+Concert,29,0.00035,0.00085,0.00132,Advertising
+Embed Optimizer,29,0.00035,0.00024,0.00132,WordPress plugins; Performance
+Glyphicons,29,0.00035,0.0,0.0,Font scripts
+HeadJS,29,0.00035,0.00061,0.00132,JavaScript libraries
+Marketo,29,0.00035,0.00122,0.00265,Marketing automation
+Metronet Profile Picture,29,0.00035,0.00012,0.0,Widgets; WordPress plugins
+MoEngage,29,0.00035,0.0,0.0,Marketing automation; Analytics
+Setupad,29,0.00035,0.00061,0.0,Advertising
+Sitefinity Insight,29,0.00035,0.0,0.0,Analytics
+Symfony,29,0.00035,0.0,0.0,Web frameworks
+Backstretch,28,0.00033,0.00024,0.0,JavaScript graphics; JavaScript libraries
+CivicTheme,28,0.00033,0.0,0.0,UI frameworks
+Lucky Orange,28,0.00033,0.00024,0.0,Analytics
+Oxygen,28,0.00033,0.0,0.0,Page builders; WordPress plugins
+Personio,28,0.00033,0.00024,0.0,Recruitment & staffing
+Plausible,28,0.00033,0.0,0.0,Analytics
+RawGit,28,0.00033,0.0,0.0,CDN
+UmiJs,28,0.00033,0.00012,0.0,JavaScript frameworks
+Clickbank,27,0.00032,0.00012,0.0,Affiliate programs
+Elementor Addon Elements,27,0.00032,0.00012,0.0,Widgets; WordPress plugins
+Flywheel,27,0.00032,0.0,0.0,PaaS; Hosting
+Getsitecontrol,27,0.00032,0.00012,0.0,Widgets; Surveys
+Htmx,27,0.00032,0.00024,0.0,JavaScript libraries
+JivoChat,27,0.00032,0.0,0.0,Live chat
+Morphext,27,0.00032,0.0,0.0,JavaScript libraries
+PCI Proxy,27,0.00032,0.00012,0.0,Payment processors
+Raphael,27,0.00032,0.0,0.0,JavaScript graphics
+Rewardful,27,0.00032,0.00012,0.0,Affiliate programs
+STN Video,27,0.00032,0.00037,0.0,Advertising; Video players
+Slim SEO,27,0.00032,0.00024,0.0,WordPress plugins
+Yandex SmartCaptcha,27,0.00032,0.00122,0.00265,Security
+pickadate.js,27,0.00032,0.0,0.0,JavaScript libraries
+Addingwell SST,26,0.00031,0.0,0.0,Tag managers
+Didomi,26,0.00031,0.00061,0.0,Cookie compliance
+Embed Any Document,26,0.00031,0.0,0.0,Widgets; WordPress plugins
+Intellimize,26,0.00031,0.00061,0.00265,A/B Testing; Personalisation
+Marked,26,0.00031,0.00012,0.0,JavaScript libraries
+Moment Timezone,26,0.00031,0.00012,0.0,JavaScript libraries
+Optibase,26,0.00031,0.00024,0.0,A/B Testing
+Quicklink,26,0.00031,0.00012,0.0,JavaScript libraries; Performance
+Timeago,26,0.00031,0.00012,0.00132,JavaScript libraries
+metisMenu,26,0.00031,0.00012,0.0,JavaScript libraries
+Convert,25,0.0003,0.00049,0.00132,A/B Testing
+Glider.js,25,0.0003,0.0,0.0,JavaScript libraries
+HCL Commerce,25,0.0003,0.00024,0.0,Ecommerce
+JSZip,25,0.0003,0.00049,0.0,JavaScript libraries
+JetEngine,25,0.0003,0.00012,0.0,WordPress plugins
+Ko-fi,25,0.0003,0.0,0.0,Widgets; Fundraising & donations
+Normalize.css,25,0.0003,0.00012,0.0,UI frameworks
+Ookla Speedtest Custom,25,0.0003,0.00012,0.0,Widgets
+PostNL,25,0.0003,0.00012,0.0,Shipping carriers
+PrestaShop,25,0.0003,0.00012,0.0,Ecommerce; CMS
+Quasar,25,0.0003,0.00049,0.0,JavaScript frameworks
+Smartocto,25,0.0003,0.00049,0.0,Analytics
+amCharts,25,0.0003,0.00012,0.0,JavaScript graphics
+lighttpd,25,0.0003,0.00012,0.0,Web servers
+A8.net,24,0.00029,0.00024,0.0,Affiliate programs
+BugHerd,24,0.00029,0.00024,0.0,Issue trackers
+Fly.io,24,0.00029,0.00012,0.00132,PaaS
+Google Looker Studio,24,0.00029,0.00049,0.00132,Analytics
+Invision Power Board,24,0.00029,0.00012,0.0,Message boards
+Kong,24,0.00029,0.00061,0.00132,Reverse proxies
+Matomo Analytics,24,0.00029,0.00037,0.00132,Analytics
+Netcore Cloud,24,0.00029,0.0,0.0,Customer data platform; Marketing automation
+Recent Posts Widget With Thumbnails,24,0.00029,0.00012,0.0,WordPress plugins
+Sensors Data,24,0.00029,0.00061,0.0,Analytics
+Silverstripe,24,0.00029,0.0,0.0,CMS
+Trusted Shops,24,0.00029,0.0,0.0,Reviews
+Typeform,24,0.00029,0.00024,0.0,Surveys
+Webpushr,24,0.00029,0.0,0.0,Marketing automation
+YUI,24,0.00029,0.00037,0.0,JavaScript libraries
+snigel AdEngine,24,0.00029,0.00012,0.0,Advertising
+Ada,23,0.00027,0.00061,0.00132,Live chat
+Centminmod,23,0.00027,0.00024,0.0,Web servers
+GoDaddy CoBlocks,23,0.00027,0.00012,0.0,WordPress plugins
+Juicer,23,0.00027,0.00024,0.0,Content curation
+Mapbox.js,23,0.00027,0.0,0.0,Maps
+NextAuth.js,23,0.00027,0.00061,0.00132,Authentication
+Plupload,23,0.00027,0.00024,0.0,JavaScript libraries
+Plyr,23,0.00027,0.00037,0.00132,Video players
+Queue-it,23,0.00027,0.00012,0.0,Performance
+Railway,23,0.00027,0.0,0.0,PaaS
+Responsive Lightbox & Gallery,23,0.00027,0.00024,0.0,WordPress plugins; Photo galleries
+Signifyd,23,0.00027,0.00012,0.0,Analytics; Security
+Tapfiliate,23,0.00027,0.00012,0.0,Affiliate programs
+Twenty Seventeen,23,0.00027,0.00037,0.00132,WordPress themes
+ValueCommerce,23,0.00027,0.00012,0.0,Affiliate programs
+govCMS,23,0.00027,0.0,0.0,CMS
+AdOpt,22,0.00026,0.0,0.0,Cookie compliance
+Adobe Flash,22,0.00026,0.00012,0.0,Programming languages
+CakePHP,22,0.00026,0.0,0.0,Web frameworks
+Ghost,22,0.00026,0.00012,0.0,CMS; Blogs
+Gnuboard,22,0.00026,0.0,0.0,CMS
+Less,22,0.00026,0.00037,0.00132,Miscellaneous
+Level Access,22,0.00026,0.00024,0.00132,Accessibility
+Stitches,22,0.00026,0.00024,0.00132,JavaScript frameworks; Development
+Storylane,22,0.00026,0.00012,0.0,Marketing automation
+Tally,22,0.00026,0.00024,0.0,Surveys
+Tolstoy,22,0.00026,0.0,0.0,Marketing automation
+Unbounce,22,0.00026,0.00012,0.0,Editors; Page builders
+authorize.net,22,0.00026,0.00012,0.0,Payment processors
+Classy,21,0.00025,0.0,0.0,Fundraising & donations
+FreeBSD,21,0.00025,0.00012,0.0,Operating systems
+Monetate,21,0.00025,0.00024,0.0,A/B Testing; Personalisation
+Partnerize,21,0.00025,0.0,0.0,Affiliate programs
+Quintype,21,0.00025,0.00012,0.0,CMS
+React Native for Web,21,0.00025,0.00061,0.00132,JavaScript libraries
+Rebuy,21,0.00025,0.00012,0.0,Personalisation; Shopify apps
+Retina.js,21,0.00025,0.00012,0.0,JavaScript libraries
+Salesforce Service Cloud,21,0.00025,0.00037,0.0,Live chat; CRM
+Schema App,21,0.00025,0.00061,0.00132,SEO
+VideoJS,21,0.00025,0.0,0.0,Video players
+Vike,21,0.00025,0.0,0.0,JavaScript frameworks
+comScore,21,0.00025,0.00049,0.0,Analytics
+Ahoy,20,0.00024,0.00024,0.0,Analytics
+Anthology Encompass,20,0.00024,0.00012,0.0,CRM
+Anubis,20,0.00024,0.00024,0.0,Security
+Attentive,20,0.00024,0.00012,0.0,Personalisation
+EveryAction,20,0.00024,0.0,0.0,Fundraising & donations
+Lotame,20,0.00024,0.00037,0.0,Customer data platform; Advertising
+Marfeel,20,0.00024,0.00012,0.0,Analytics; Advertising
+Moshimo,20,0.00024,0.00024,0.0,Affiliate programs
+Okta,20,0.00024,0.00012,0.0,Authentication
+Ordergroove,20,0.00024,0.00012,0.0,Payment processors
+Performant Translations,20,0.00024,0.0,0.0,WordPress plugins; Performance
+Pimcore,20,0.00024,0.00037,0.0,CMS; Ecommerce
+Qwik,20,0.00024,0.00024,0.0,Web frameworks
+Rambler,20,0.00024,0.00012,0.0,Analytics
+SPIP,20,0.00024,0.0,0.0,CMS
+Twenty Twenty-One,20,0.00024,0.00024,0.0,WordPress themes
+Yandex.Cloud,20,0.00024,0.00012,0.0,PaaS
+Zepto,20,0.00024,0.00037,0.00132,JavaScript libraries
+jPlayer,20,0.00024,0.00037,0.0,Video players; JavaScript libraries
+mod_ssl,20,0.00024,0.0,0.0,Web server extensions
+Accessible360,19,0.00023,0.00037,0.0,Accessibility
+AcuityAds,19,0.00023,0.00037,0.0,Advertising
+Advanced Custom Fields,19,0.00023,0.00024,0.0,WordPress plugins
+Allyant,19,0.00023,0.00037,0.0,Accessibility
+Braintree,19,0.00023,0.0,0.0,Payment processors
+ElasticSuite,19,0.00023,0.0,0.0,Search engines
+Feefo,19,0.00023,0.00012,0.0,Reviews
+FullCalendar,19,0.00023,0.00012,0.0,Widgets
+Labrador CMS,19,0.00023,0.00024,0.0,CMS
+PostgreSQL,19,0.00023,0.00037,0.00132,Databases
+Quantum Metric,19,0.00023,0.00061,0.0,Analytics
+Reveal.js,19,0.00023,0.0,0.0,JavaScript frameworks
+Riskified,19,0.00023,0.00012,0.0,Analytics; Security
+Spring,19,0.00023,0.00061,0.00265,Web frameworks
+Stackable,19,0.00023,0.00024,0.0,WordPress plugins
+Statamic,19,0.00023,0.00024,0.0,CMS
+Wix eCommerce,19,0.00023,0.00037,0.0,Ecommerce
+jQuery DevBridge Autocomplete,19,0.00023,0.00012,0.0,JavaScript libraries
+BEM,18,0.00021,0.00012,0.0,JavaScript frameworks
+Bogos,18,0.00021,0.0,0.0,Shopify apps
+Campaign Monitor,18,0.00021,0.0,0.0,Marketing automation; Email
+Contextual Related Posts,18,0.00021,0.00012,0.0,Widgets; WordPress plugins
+Email Encoder for Wordpress,18,0.00021,0.0,0.0,Widgets; WordPress plugins
+ExpressionEngine,18,0.00021,0.0,0.0,CMS
+Fluid Player,18,0.00021,0.00012,0.0,Video players
+FlyingPress,18,0.00021,0.0,0.0,WordPress plugins; Performance
+HT Mega,18,0.00021,0.00012,0.0,Widgets; WordPress plugins
+Hogan.js,18,0.00021,0.0,0.0,JavaScript frameworks
+JsObservable,18,0.00021,0.00037,0.0,JavaScript libraries
+JsRender,18,0.00021,0.00037,0.0,JavaScript libraries
+JsViews,18,0.00021,0.00037,0.0,JavaScript libraries
+Neve,18,0.00021,0.00012,0.0,WordPress themes
+Quill,18,0.00021,0.00037,0.0,Rich text editors
+RebelMouse,18,0.00021,0.0,0.0,CMS
+Simple Analytics,18,0.00021,0.0,0.0,Analytics
+Twenty Sixteen,18,0.00021,0.00012,0.0,WordPress themes
+mod_jk,18,0.00021,0.00012,0.0,Web server extensions
+pdfmake,18,0.00021,0.00012,0.0,JavaScript libraries
+vBulletin,18,0.00021,0.00012,0.0,Message boards
+Aklamio,17,0.0002,0.00012,0.0,Referral marketing
+Canny,17,0.0002,0.00012,0.0,Issue trackers
+Concrete CMS,17,0.0002,0.00012,0.00132,CMS
+Custom Twitter Feeds,17,0.0002,0.0,0.0,Widgets; WordPress plugins
+Endurance Page Cache,17,0.0002,0.00012,0.0,WordPress plugins; Caching
+GrowthBook,17,0.0002,0.00012,0.0,A/B Testing
+Koko Analytics,17,0.0002,0.00012,0.0,Analytics; WordPress plugins
+Mastodon,17,0.0002,0.00012,0.0,Message boards
+Nosto,17,0.0002,0.0,0.0,Personalisation; A/B Testing
+Omniconvert,17,0.0002,0.0,0.0,A/B Testing
+OpenCms,17,0.0002,0.00024,0.0,CMS
+Photo Gallery,17,0.0002,0.0,0.0,WordPress plugins; Photo galleries
+Request Metrics,17,0.0002,0.00085,0.0,Performance
+SAP Commerce Cloud,17,0.0002,0.00085,0.0,Ecommerce
+Sendinblue,17,0.0002,0.00012,0.0,Marketing automation; Email
+Shopware,17,0.0002,0.0,0.0,Ecommerce
+SiteOrigin Widgets Bundle,17,0.0002,0.00024,0.0,WordPress plugins
+SoundCloud,17,0.0002,0.00037,0.00132,Widgets
+Twenty Twenty,17,0.0002,0.0,0.0,WordPress themes
+Admixer,16,0.00019,0.00024,0.0,Advertising
+BeTheme,16,0.00019,0.0,0.0,WordPress themes
+ConvertKit,16,0.00019,0.0,0.0,Marketing automation; Email
+CoreMedia,16,0.00019,0.00024,0.0,CMS
+Cornerstone,16,0.00019,0.0,0.0,CMS
+Cufon,16,0.00019,0.00024,0.0,Font scripts
+Dable,16,0.00019,0.0,0.0,Advertising
+Erlang,16,0.00019,0.0,0.0,Programming languages
+Exhibit,16,0.00019,0.00037,0.00265,JavaScript graphics
+JavaServer Faces,16,0.00019,0.00037,0.0,Web frameworks
+JavaServer Pages,16,0.00019,0.0,0.0,Web frameworks
+Liferay,16,0.00019,0.00012,0.0,CMS
+MailerLite,16,0.00019,0.00012,0.0,Marketing automation
+Mautic,16,0.00019,0.00012,0.0,Marketing automation
+Moodle,16,0.00019,0.00012,0.0,LMS
+October CMS,16,0.00019,0.0,0.0,CMS
+Onsen UI,16,0.00019,0.00195,0.01058,Mobile frameworks
+Paper.js,16,0.00019,0.00012,0.0,JavaScript graphics
+Searchanise,16,0.00019,0.0,0.0,Search engines
+W3.CSS,16,0.00019,0.0,0.0,UI frameworks
+AdRoll,15,0.00018,0.00024,0.0,Advertising; Retargeting
+Animate It,15,0.00018,0.00012,0.0,WordPress plugins
+Auth0,15,0.00018,0.00012,0.00132,Authentication
+Beehiiv RSS feed,15,0.00018,0.00024,0.0,Feed readers
+Bluehost,15,0.00018,0.0,0.0,Hosting
+Choices,15,0.00018,0.00012,0.0,JavaScript libraries
+Donorbox,15,0.00018,0.0,0.0,Fundraising & donations
+Flockler,15,0.00018,0.00012,0.0,Widgets
+Freshchat,15,0.00018,0.0,0.0,Live chat
+Gcore,15,0.00018,0.00037,0.0,CDN
+Grav,15,0.00018,0.0,0.0,CMS
+Hello Bar,15,0.00018,0.00012,0.0,Widgets
+IconScout,15,0.00018,0.0,0.0,Miscellaneous
+Imagekit,15,0.00018,0.00012,0.0,Photo galleries
+Java Servlet,15,0.00018,0.0,0.0,Web frameworks
+K-Sup,15,0.00018,0.0,0.0,CMS
+Linkedin Sign-in,15,0.00018,0.00024,0.0,Authentication
+MailChimp for WooCommerce,15,0.00018,0.0,0.0,WordPress plugins
+Metorik,15,0.00018,0.0,0.0,Ecommerce
+Narvar,15,0.00018,0.00037,0.0,Returns; Shipping carriers
+Odoo,15,0.00018,0.00024,0.00132,CMS
+Orbit Slider,15,0.00018,0.0,0.0,JavaScript libraries
+ParcelPanel,15,0.00018,0.0,0.0,Returns
+Sharethrough,15,0.00018,0.00012,0.0,Advertising
+Snap.svg,15,0.00018,0.00012,0.0,JavaScript libraries
+Stencil,15,0.00018,0.00024,0.0,Web frameworks
+Tidio,15,0.00018,0.00012,0.0,Live chat
+Twenty Fifteen,15,0.00018,0.00024,0.0,WordPress themes
+Twitter Emoji (Twemoji),15,0.00018,0.0,0.0,Font scripts
+Zoho SalesIQ,15,0.00018,0.00012,0.0,Live chat
+slideout,15,0.00018,0.0,0.0,JavaScript libraries
+Blocksy Companion,14,0.00017,0.0,0.0,WordPress plugins
+Bootstrap Table,14,0.00017,0.0,0.0,JavaScript libraries
+CDN77,14,0.00017,0.00012,0.0,CDN
+Closure Library,14,0.00017,0.0,0.0,JavaScript libraries
+Essential Blocks,14,0.00017,0.00024,0.0,WordPress plugins
+Fedora,14,0.00017,0.0,0.0,Operating systems
+Greenhouse,14,0.00017,0.00061,0.0,Recruitment & staffing
+OptiMonk,14,0.00017,0.00024,0.0,Cart abandonment; Retargeting
+Pelcro,14,0.00017,0.0,0.0,Payment processors
+Poptin,14,0.00017,0.00024,0.0,Marketing automation
+Re:amaze,14,0.00017,0.0,0.0,Live chat
+StackPath,14,0.00017,0.0,0.0,CDN
+Strava,14,0.00017,0.00012,0.0,Widgets
+Tapad,14,0.00017,0.00012,0.0,Advertising
+Translate WordPress,14,0.00017,0.0,0.0,WordPress plugins; Translation
+UsableNet,14,0.00017,0.00037,0.0,Accessibility
+Very Good Security,14,0.00017,0.00049,0.00132,Security
+Warmly,14,0.00017,0.0,0.0,Marketing automation
+WookMark,14,0.00017,0.00012,0.0,JavaScript libraries
+mod_wsgi,14,0.00017,0.00012,0.0,Web server extensions
+BetterDocs,13,0.00015,0.0,0.0,Documentation
+BuySellAds,13,0.00015,0.00024,0.00132,Advertising
+Carbon Ads,13,0.00015,0.00024,0.0,Advertising
+Contao,13,0.00015,0.0,0.0,CMS
+ExactMetrics,13,0.00015,0.0,0.0,WordPress plugins; Analytics
+Fast Simon,13,0.00015,0.0,0.0,Ecommerce
+Feroot,13,0.00015,0.00024,0.0,Payment processors
+Floating UI,13,0.00015,0.00037,0.0,JavaScript libraries
+Fork Awesome,13,0.00015,0.00012,0.0,Font scripts
+GTranslate,13,0.00015,0.0,0.0,WordPress plugins; Translation
+Google Analytics for WooCommerce,13,0.00015,0.0,0.0,Analytics; WordPress plugins
+IBM Carbon Design System,13,0.00015,0.00037,0.00132,UI frameworks
+Pikaday,13,0.00015,0.00012,0.0,JavaScript libraries
+Podbean,13,0.00015,0.00024,0.0,Hosting
+PriceSpider,13,0.00015,0.0,0.0,Customer data platform
+Rhymix,13,0.00015,0.00024,0.0,CMS
+Screenfull.js,13,0.00015,0.00037,0.0,JavaScript libraries
+SheerID,13,0.00015,0.00049,0.00265,Miscellaneous
+SockJS,13,0.00015,0.00037,0.0,JavaScript libraries
+Substack,13,0.00015,0.00012,0.00132,Blogs
+SyntaxHighlighter,13,0.00015,0.00037,0.00265,Miscellaneous
+The Monetyzer,13,0.00015,0.0,0.0,Advertising
+Uvicorn,13,0.00015,0.00024,0.0,Web servers
+VWO,13,0.00015,0.00049,0.0,Analytics; A/B Testing
+WPForms,13,0.00015,0.00012,0.0,WordPress plugins; Form builders
+ActBlue,12,0.00014,0.0,0.0,Fundraising & donations
+Agora,12,0.00014,0.00024,0.0,PaaS
+All in One Accessibility,12,0.00014,0.0,0.0,Accessibility
+Aprimo,12,0.00014,0.0,0.0,Digital asset management
+Automatic.css,12,0.00014,0.00012,0.0,UI frameworks; WordPress plugins
+Chargebee,12,0.00014,0.00024,0.0,Payment processors
+Cleave.js,12,0.00014,0.0,0.0,JavaScript libraries
+Cloudimage,12,0.00014,0.00024,0.0,CDN; Digital asset management
+CoreMedia Content Cloud,12,0.00014,0.00012,0.0,CMS; Digital asset management
+CreateJS,12,0.00014,0.00024,0.0,CDN
+Crisp Live Chat,12,0.00014,0.0,0.0,Live chat
+Easy Accordion,12,0.00014,0.0,0.0,WordPress plugins
+Flying Pages,12,0.00014,0.0,0.0,WordPress plugins; Performance
+FrontPage,12,0.00014,0.00012,0.0,Editors
+Frontify,12,0.00014,0.00012,0.0,Digital asset management
+Italiaonline,12,0.00014,0.00024,0.0,Page builders
+Lenis,12,0.00014,0.0,0.0,JavaScript libraries
+List.js,12,0.00014,0.0,0.0,JavaScript libraries
+Locomotive Scroll,12,0.00014,0.0,0.0,JavaScript libraries
+MDBootstrap,12,0.00014,0.00012,0.0,UI frameworks
+Publytics,12,0.00014,0.0,0.0,Analytics
+Rtoaster,12,0.00014,0.0,0.0,Personalisation
+Tencent Waterproof Wall,12,0.00014,0.00012,0.0,Hosting panels; Security
+Treasure Data,12,0.00014,0.00024,0.0,Customer data platform
+Valuad,12,0.00014,0.00024,0.0,Advertising
+Visual Composer,12,0.00014,0.00024,0.0,Page builders
+WP Job Openings,12,0.00014,0.00012,0.0,WordPress plugins; Recruitment & staffing
+Yoast SEO for Shopify,12,0.00014,0.0,0.0,SEO; Shopify apps
+Adobe Experience Manager Edge Delivery Services,11,0.00013,0.00037,0.00265,CMS
+Aweber,11,0.00013,0.00012,0.0,Marketing automation; Email
+CFML,11,0.00013,0.00024,0.0,Programming languages
+Exit Bee,11,0.00013,0.00012,0.0,Advertising
+FlippingBook,11,0.00013,0.00024,0.0,Widgets
+Flocktory,11,0.00013,0.00024,0.0,Referral marketing; Loyalty & rewards
+Flowbite,11,0.00013,0.00012,0.0,UI frameworks
+GoCertify,11,0.00013,0.0,0.0,Widgets
+HurryTimer,11,0.00013,0.0,0.0,Widgets; WordPress plugins
+Kochava,11,0.00013,0.00024,0.0,Marketing automation
+Loox,11,0.00013,0.00012,0.0,Reviews
+Next Total,11,0.00013,0.00012,0.0,Ecommerce
+Ninja Forms,11,0.00013,0.0,0.0,WordPress plugins; Form builders
+Orchard Core,11,0.00013,0.0,0.0,CMS
+RevContent,11,0.00013,0.00012,0.0,Advertising; Widgets
+Reviews.io,11,0.00013,0.0,0.0,Reviews
+SDL Tridion,11,0.00013,0.0,0.0,CMS
+Sellwild,11,0.00013,0.00012,0.0,Ecommerce
+SendPulse,11,0.00013,0.0,0.0,Marketing automation; Email
+SmartRecruiters,11,0.00013,0.00024,0.0,Recruitment & staffing
+TanStack,11,0.00013,0.00024,0.0,JavaScript libraries
+Tencent Cloud,11,0.00013,0.00085,0.0,CDN; PaaS
+ThinkPHP,11,0.00013,0.0,0.0,Web frameworks
+Twenty Nineteen,11,0.00013,0.0,0.0,WordPress themes
+Understrap,11,0.00013,0.0,0.0,WordPress themes
+WP Featherlight,11,0.00013,0.00012,0.0,WordPress plugins
+WooCommerce Stripe Payment Gateway,11,0.00013,0.0,0.0,WordPress plugins
+fullPage.js,11,0.00013,0.0,0.0,JavaScript libraries
+Acquia Cloud Platform CDN,10,0.00012,0.0,0.0,CDN
+Amazon EC2,10,0.00012,0.00012,0.0,Web servers
+Carrot quest,10,0.00012,0.00049,0.00132,Analytics; Live chat
+Elixir,10,0.00012,0.0,0.0,Programming languages
+Embedly,10,0.00012,0.00012,0.0,Widgets
+Flot,10,0.00012,0.0,0.0,JavaScript graphics
+Hotjar,10,0.00012,0.00037,0.0,Analytics
+Ibexa DXP,10,0.00012,0.0,0.0,CMS
+Instana,10,0.00012,0.00012,0.0,Analytics; Issue trackers; RUM
+Jobvite,10,0.00012,0.00024,0.0,Recruitment & staffing
+Kimonix,10,0.00012,0.0,0.0,Ecommerce
+LearnDash,10,0.00012,0.00012,0.0,LMS; WordPress plugins
+Liberapay,10,0.00012,0.00024,0.00265,Payment processors
+Media.net,10,0.00012,0.00024,0.00132,Advertising
+Merit,10,0.00012,0.00012,0.0,Marketing automation
+Microsoft Visual Studio,10,0.00012,0.00012,0.0,Development
+Moneris,10,0.00012,0.0,0.0,Payment processors
+Network for Good,10,0.00012,0.00012,0.0,Fundraising & donations
+NoPaperForms,10,0.00012,0.0,0.0,CRM
+PowerReviews,10,0.00012,0.0,0.0,Reviews
+Shortcodes Ultimate,10,0.00012,0.00012,0.0,WordPress plugins
+SnapWidget,10,0.00012,0.0,0.0,Widgets
+Thrive Architect,10,0.00012,0.0,0.0,WordPress plugins; Page builders
+TwicPics,10,0.00012,0.00012,0.0,CDN; JavaScript libraries
+dc.js,10,0.00012,0.00012,0.0,JavaScript graphics; JavaScript libraries
+ecbeing,10,0.00012,0.0,0.0,Ecommerce
+qiankun,10,0.00012,0.00049,0.0,JavaScript libraries
+AddEvent,9,0.00011,0.0,0.0,Appointment scheduling
+Addsearch,9,0.00011,0.00024,0.0,Search engines
+Altcha,9,0.00011,0.00012,0.0,Security
+Basis Technologies,9,0.00011,0.0,0.0,Advertising
+Chevereto,9,0.00011,0.0,0.0,Photo galleries; Miscellaneous
+Chili Piper,9,0.00011,0.00012,0.0,Appointment scheduling
+Contensis,9,0.00011,0.00024,0.0,CMS
+DM Polopoly,9,0.00011,0.0,0.0,CMS
+Dojo,9,0.00011,0.0,0.0,JavaScript libraries
+Eloqua,9,0.00011,0.0,0.0,Marketing automation
+Flip-Pay,9,0.00011,0.00024,0.0,Payment processors
+FormAssembly,9,0.00011,0.0,0.0,Form builders
+GenerateBlocks,9,0.00011,0.00012,0.0,WordPress plugins
+Geniee,9,0.00011,0.00012,0.0,Advertising
+Google Customer Reviews,9,0.00011,0.0,0.0,Reviews
+HeroUI,9,0.00011,0.0,0.0,UI frameworks
+Instatus,9,0.00011,0.00012,0.0,Issue trackers
+Intersection Observer,9,0.00011,0.00012,0.0,Performance; JavaScript libraries
+Jetty,9,0.00011,0.0,0.0,Web servers
+LaunchDarkly,9,0.00011,0.00037,0.0,Feature management
+Lead Forensics,9,0.00011,0.0,0.0,Analytics
+Lunr.js,9,0.00011,0.00012,0.0,JavaScript libraries
+OXID eShop Enterprise Edition,9,0.00011,0.0,0.0,Ecommerce; PaaS
+Onfido,9,0.00011,0.00024,0.0,Security; Authentication
+Otter Blocks,9,0.00011,0.00012,0.0,WordPress plugins
+Qgiv,9,0.00011,0.0,0.0,Fundraising & donations
+Sass,9,0.00011,0.00012,0.0,Programming languages
+Scala,9,0.00011,0.0,0.0,Programming languages
+Sitevision CMS,9,0.00011,0.0,0.0,CMS
+Spotify Web API,9,0.00011,0.00024,0.00132,Miscellaneous
+Tealium AudienceStream,9,0.00011,0.00012,0.0,Segmentation
+ThemeGrill ColorMag,9,0.00011,0.0,0.0,WordPress themes
+Themify Builder,9,0.00011,0.0,0.0,Page builders; WordPress plugins
+Tolt,9,0.00011,0.00012,0.0,Affiliate programs
+Tradedoubler,9,0.00011,0.00024,0.0,Affiliate programs
+Twenty Twenty-Five,9,0.00011,0.00012,0.0,WordPress themes
+UserLike,9,0.00011,0.0,0.0,Live chat
+Whova,9,0.00011,0.0,0.0,Appointment scheduling
+aThemes Sydney,9,0.00011,0.0,0.0,WordPress themes
+bet365,9,0.00011,0.00049,0.0,Miscellaneous
+iCIMS,9,0.00011,0.00024,0.0,Recruitment & staffing
+imperia CMS,9,0.00011,0.00012,0.0,CMS
+libphonenumber,9,0.00011,0.0,0.0,JavaScript libraries
+mod_dav,9,0.00011,0.0,0.0,Web server extensions
+nopCommerce,9,0.00011,0.0,0.0,Ecommerce
+osCommerce,9,0.00011,0.00012,0.0,Ecommerce
+AccessTrade,8,0.0001,0.00012,0.0,Affiliate programs
+Airtable,8,0.0001,0.00012,0.0,Widgets
+AnythingSlider,8,0.0001,0.0,0.0,JavaScript libraries
+Asana,8,0.0001,0.00012,0.0,Issue trackers
+Azion,8,0.0001,0.00012,0.00132,CDN
+Black Crow,8,0.0001,0.0,0.0,Marketing automation
+Blazor,8,0.0001,0.0,0.0,Web frameworks
+BuddyPress,8,0.0001,0.0,0.0,WordPress plugins
+Buy me a coffee,8,0.0001,0.0,0.0,Widgets; Fundraising & donations
+Chatango,8,0.0001,0.00024,0.0,Widgets
+CiviCRM,8,0.0001,0.0,0.0,CRM
+ColorMag,8,0.0001,0.0,0.0,WordPress themes
+Conword,8,0.0001,0.0,0.0,Translation
+CyberChimps Responsive,8,0.0001,0.0,0.0,WordPress themes
+Ecal,8,0.0001,0.00012,0.0,Marketing automation
+EventOn,8,0.0001,0.0,0.0,Appointment scheduling; WordPress plugins
+FC2 Analyzer,8,0.0001,0.00012,0.0,Analytics
+Hatena Blog,8,0.0001,0.00012,0.0,CMS; Blogs
+HighLevel,8,0.0001,0.00012,0.0,Marketing automation; CRM
+IP2Location.io,8,0.0001,0.0,0.0,Geolocation
+Infogram,8,0.0001,0.0,0.0,Widgets
+Joinchat,8,0.0001,0.00012,0.0,Live chat
+KPHP,8,0.0001,0.00049,0.00397,Programming languages
+Kasada,8,0.0001,0.00037,0.0,Security
+Kleecks,8,0.0001,0.0,0.0,Ecommerce
+Master Slider,8,0.0001,0.00012,0.0,Photo galleries
+Neos CMS,8,0.0001,0.00012,0.0,CMS
+Neos Flow,8,0.0001,0.00012,0.0,Web frameworks
+Omny Studio,8,0.0001,0.00012,0.0,Widgets
+OpinionBar,8,0.0001,0.0,0.0,Surveys
+Oracle Commerce Cloud,8,0.0001,0.0,0.0,Ecommerce
+Phoenix Framework,8,0.0001,0.0,0.0,Web frameworks
+Phoenix LiveView,8,0.0001,0.0,0.0,Web frameworks
+Play,8,0.0001,0.0,0.0,Web frameworks
+Pollster,8,0.0001,0.0,0.0,Surveys
+PubLive,8,0.0001,0.0,0.0,CMS
+PurpleAds,8,0.0001,0.00012,0.0,Advertising
+Quant,8,0.0001,0.0,0.0,CMS
+Queryly,8,0.0001,0.00049,0.0,Search engines
+Shogun Frontend,8,0.0001,0.0,0.0,Ecommerce frontends
+Shopify Web Components,8,0.0001,0.0,0.0,Web frameworks
+TDesign,8,0.0001,0.00012,0.0,UI frameworks
+The Hotels Network,8,0.0001,0.0,0.0,Analytics; Personalisation
+Tockify,8,0.0001,0.0,0.0,Widgets
+Twenty Twelve,8,0.0001,0.0,0.0,WordPress themes
+UltimatelySocial,8,0.0001,0.0,0.0,WordPress plugins
+Umami,8,0.0001,0.00024,0.0,Analytics
+Vercel Analytics,8,0.0001,0.0,0.0,Analytics
+Web Worker Offloading,8,0.0001,0.0,0.0,WordPress plugins; Performance
+WooCommerce Multilingual,8,0.0001,0.0,0.0,WordPress plugins; Translation
+WorldShopping,8,0.0001,0.0,0.0,Cross border ecommerce
+Wunderkind,8,0.0001,0.00037,0.0,Marketing automation
+Wysistat,8,0.0001,0.00012,0.0,Analytics
+digi·access,8,0.0001,0.0,0.0,Accessibility
+eSSENTIAL Accessibility,8,0.0001,0.00012,0.0,Accessibility
+jQuery Sparklines,8,0.0001,0.0,0.0,JavaScript graphics
+Afterpay,7,8e-05,0.0,0.0,Payment processors; Buy now pay later
+Agility CMS,7,8e-05,0.0,0.0,CMS
+Amaze UI,7,8e-05,0.0,0.0,JavaScript libraries
+Angler AI,7,8e-05,0.00012,0.0,Marketing automation
+ArcGIS API for JavaScript,7,8e-05,0.00012,0.0,Maps
+Athos Commerce,7,8e-05,0.0,0.0,Search engines
+Avis Verifies,7,8e-05,0.0,0.0,Reviews
+Better Click To Tweet,7,8e-05,0.0,0.0,WordPress plugins
+CacheFly,7,8e-05,0.00012,0.0,CDN
+Clarip,7,8e-05,0.00012,0.0,Cookie compliance
+ContentExchange,7,8e-05,0.00012,0.0,Advertising
+Cookie Information,7,8e-05,0.00012,0.0,Cookie compliance
+Cowboy,7,8e-05,0.0,0.0,Web servers
+Discuz! X,7,8e-05,0.0,0.0,Message boards
+Docker,7,8e-05,0.00012,0.0,Containers
+EasyEngine,7,8e-05,0.00012,0.0,Development; Hosting panels
+Elementor Cloud,7,8e-05,0.00012,0.0,Hosting
+Eleventy,7,8e-05,0.00012,0.0,Static site generator
+Enzuzo,7,8e-05,0.0,0.0,Cookie compliance
+Flying Analytics,7,8e-05,0.0,0.0,WordPress plugins
+Fortinet FortiGate,7,8e-05,0.00012,0.0,Security
+GeoEdge,7,8e-05,0.00037,0.0,Advertising
+Giosg,7,8e-05,0.0,0.0,Live chat
+Glance,7,8e-05,0.00024,0.0,Remote access
+GoatCounter,7,8e-05,0.0,0.0,Analytics
+HashThemes Total,7,8e-05,0.00012,0.0,WordPress themes
+Kintone,7,8e-05,0.00012,0.0,CRM
+MODX,7,8e-05,0.0,0.0,CMS
+ManyChat,7,8e-05,0.0,0.0,Marketing automation; Live chat
+MkDocs,7,8e-05,0.0,0.0,Documentation
+Model Context Protocol,7,8e-05,0.00012,0.0,
+Morris.js,7,8e-05,0.0,0.0,JavaScript libraries
+OXID eShop,7,8e-05,0.0,0.0,Ecommerce
+Ometria,7,8e-05,0.0,0.0,Marketing automation; Customer data platform
+OpenCart,7,8e-05,0.0,0.0,Ecommerce; CMS
+Optimole,7,8e-05,0.00012,0.0,Digital asset management
+Outlook Web App,7,8e-05,0.0,0.0,Webmail
+Ownpage,7,8e-05,0.0,0.0,Personalisation
+Responsive Nav,7,8e-05,0.0,0.0,JavaScript libraries
+Senja,7,8e-05,0.0,0.0,Reviews
+Signalize,7,8e-05,0.0,0.0,Marketing automation
+SociableKIT,7,8e-05,0.0,0.0,Widgets
+Squiz Matrix,7,8e-05,0.0,0.0,CMS
+Super Socializer,7,8e-05,0.0,0.0,Authentication; WordPress plugins
+Supsystic,7,8e-05,0.0,0.0,WordPress plugins
+Taggbox,7,8e-05,0.0,0.0,Widgets
+Tapcart,7,8e-05,0.0,0.0,Miscellaneous
+ThimPress LearnPress,7,8e-05,0.0,0.0,WordPress plugins; LMS
+TrackJs,7,8e-05,0.0,0.0,Analytics
+Twenty Fourteen,7,8e-05,0.00024,0.0,WordPress themes
+Videoo.tv,7,8e-05,0.0,0.0,Video players
+Weebly,7,8e-05,0.00012,0.00132,CMS
+Wink,7,8e-05,0.00012,0.0,Mobile frameworks; JavaScript frameworks
+YooMoney,7,8e-05,0.00012,0.0,Payment processors
+Yotpo Loyalty & Referrals,7,8e-05,0.0,0.0,Loyalty & rewards
+Zip,7,8e-05,0.00012,0.0,Payment processors; Buy now pay later
+eKomi,7,8e-05,0.0,0.0,Widgets
+microCMS,7,8e-05,0.0,0.0,CMS
+phpBB,7,8e-05,0.00012,0.0,Message boards
+web-vitals,7,8e-05,0.00037,0.0,JavaScript libraries; RUM
+Admatic,6,7e-05,0.0,0.0,Advertising
+Affiliate B,6,7e-05,0.0,0.0,Affiliate programs; Advertising
+AllMyLinks,6,7e-05,0.00024,0.0,Page builders
+Altis,6,7e-05,0.0,0.0,CMS
+Ametys,6,7e-05,0.0,0.0,CMS
+Amplify JS,6,7e-05,0.0,0.0,JavaScript libraries
+Atlassian Statuspage,6,7e-05,0.0,0.0,Issue trackers; PaaS
+BitPay,6,7e-05,0.00012,0.0,Payment processors
+Blue Triangle,6,7e-05,0.00012,0.0,Security; RUM
+CS Cart,6,7e-05,0.0,0.0,Ecommerce
+Ceros,6,7e-05,0.0,0.0,Content curation
+Circle,6,7e-05,0.0,0.0,Message boards
+Click & Pledge,6,7e-05,0.00037,0.0,Fundraising & donations
+ClickCease,6,7e-05,0.00012,0.0,Security
+Commanders Act TrustCommander,6,7e-05,0.0,0.0,Cookie compliance
+Converge,6,7e-05,0.0,0.0,Marketing automation
+CookieHub,6,7e-05,0.0,0.0,Cookie compliance
+Cool Tag Cloud,6,7e-05,0.0,0.0,Widgets; WordPress plugins
+Countdown Timer Ultimate,6,7e-05,0.0,0.0,Widgets; WordPress plugins
+Discourse,6,7e-05,0.0,0.0,Message boards
+DokuWiki,6,7e-05,0.00012,0.0,Wikis
+Epoq,6,7e-05,0.0,0.0,Personalisation
+Extend,6,7e-05,0.00024,0.0,Fulfilment
+Fat-Free Framework,6,7e-05,0.0,0.0,Web frameworks
+Fondue,6,7e-05,0.0,0.0,Loyalty & rewards
+GetYourGuide,6,7e-05,0.0,0.0,Appointment scheduling
+GiveWP,6,7e-05,0.0,0.0,Fundraising & donations; WordPress plugins
+Goober,6,7e-05,0.00012,0.0,JavaScript libraries
+Hexo,6,7e-05,0.0,0.0,Static site generator
+Ideal Media,6,7e-05,0.00012,0.0,Advertising
+Instafeed.js,6,7e-05,0.0,0.0,JavaScript libraries
+Judge.me,6,7e-05,0.0,0.0,Reviews
+Kaltura,6,7e-05,0.00024,0.0,Video players; Livestreaming
+KineticJS,6,7e-05,0.0,0.0,JavaScript graphics
+Kiprotect,6,7e-05,0.0,0.0,Security
+Loop Returns,6,7e-05,0.0,0.0,Returns
+MongoDB,6,7e-05,0.0,0.0,Databases
+Netlify Create,6,7e-05,0.0,0.0,Page builders
+OpenWeb,6,7e-05,0.00037,0.00132,Advertising
+Paddle,6,7e-05,0.0,0.0,Payment processors
+PayU Payment,6,7e-05,0.00012,0.0,Payment processors
+Payload CMS,6,7e-05,0.0,0.0,CMS
+PhotoShelter for Brands,6,7e-05,0.00012,0.0,Digital asset management
+Pinia,6,7e-05,0.0,0.0,JavaScript libraries
+Premio Chaty,6,7e-05,0.0,0.0,WordPress plugins
+Prepr,6,7e-05,0.0,0.0,CMS
+ProcessWire,6,7e-05,0.0,0.0,CMS
+ProvenExpert,6,7e-05,0.0,0.0,Widgets
+Pubperf,6,7e-05,0.0,0.0,Analytics
+Ramda,6,7e-05,0.00012,0.0,JavaScript libraries
+Scalapay,6,7e-05,0.0,0.0,Payment processors; Buy now pay later
+Searchspring,6,7e-05,0.0,0.0,Search engines
+Section.io,6,7e-05,0.0,0.0,CDN
+SecureMetrics,6,7e-05,0.0,0.0,Security
+SendHeap,6,7e-05,0.00012,0.0,Marketing automation
+SimpleSAMLphp,6,7e-05,0.0,0.0,Authentication
+SiteGround,6,7e-05,0.0,0.0,PaaS; Hosting
+SiteLock,6,7e-05,0.00012,0.0,Security
+Sobot Live Chat,6,7e-05,0.00024,0.0,Live chat
+Stackbit,6,7e-05,0.0,0.0,Page builders
+Supademo,6,7e-05,0.0,0.0,Widgets
+Survicate,6,7e-05,0.00049,0.0,Surveys
+THRON,6,7e-05,0.0,0.0,Digital asset management
+TalksMedia,6,7e-05,0.00012,0.0,Advertising
+Tapatalk,6,7e-05,0.0,0.0,Message boards
+Themeansar Newsup,6,7e-05,0.0,0.0,WordPress themes
+Trustindex,6,7e-05,0.00012,0.0,Reviews
+Variti,6,7e-05,0.00012,0.0,Security
+VerticalScope,6,7e-05,0.0,0.0,Advertising
+WeltPixel Pearl Theme,6,7e-05,0.0,0.0,Miscellaneous
+WordLift,6,7e-05,0.00012,0.0,SEO
+Wufoo,6,7e-05,0.0,0.0,Surveys
+Yandex.Direct,6,7e-05,0.00012,0.0,Advertising
+Zipchat,6,7e-05,0.0,0.0,Live chat
+fraud0,6,7e-05,0.00012,0.0,Security
+jsPDF,6,7e-05,0.0,0.0,JavaScript libraries
+petite-vue,6,7e-05,0.0,0.0,Miscellaneous
+truvid,6,7e-05,0.00012,0.0,Advertising
+<model-viewer>,5,6e-05,0.0,0.0,Augmented reality
+AD EBiS,5,6e-05,0.00024,0.0,Advertising; Marketing automation
+Adverticum,5,6e-05,0.0,0.0,Advertising
+Affiliatly,5,6e-05,0.00012,0.0,Affiliate programs
+Affirm,5,6e-05,0.00012,0.0,Payment processors; Buy now pay later
+Aniview Ad Server,5,6e-05,0.00012,0.0,Advertising
+AntiBot.Cloud,5,6e-05,0.0,0.0,Security
+Appier,5,6e-05,0.00037,0.0,Advertising
+Boost.ai,5,6e-05,0.0,0.0,Live chat; CRM
+Bullseye,5,6e-05,0.0,0.0,Geolocation
+CaliberMind,5,6e-05,0.00012,0.0,Analytics
+Canto,5,6e-05,0.0,0.0,Digital asset management
+Chakra UI,5,6e-05,0.00012,0.0,UI frameworks
+CleverReach,5,6e-05,0.0,0.0,Email
+CloudCannon,5,6e-05,0.00012,0.0,CMS
+Cool Timeline,5,6e-05,0.0,0.0,Widgets; WordPress plugins
+Crowdsignal,5,6e-05,0.0,0.0,Surveys
+CrownPeak Universal Consent Platform,5,6e-05,0.0,0.0,Cookie compliance
+Dianomi,5,6e-05,0.00037,0.0,Advertising
+ESW,5,6e-05,0.0,0.0,Cross border ecommerce
+EditPlus,5,6e-05,0.00012,0.0,Editors
+EthicalAds,5,6e-05,0.00012,0.0,Advertising
+Evidon,5,6e-05,0.0,0.0,Cookie compliance
+F5 BigIP,5,6e-05,0.0,0.0,Reverse proxies
+Flat UI,5,6e-05,0.0,0.0,UI frameworks
+Geoapify,5,6e-05,0.0,0.0,Maps
+Hetzner,5,6e-05,0.00037,0.0,Hosting; PaaS
+Howler.js,5,6e-05,0.00012,0.0,JavaScript libraries
+IBM DataPower,5,6e-05,0.0,0.0,Reverse proxies
+ID5,5,6e-05,0.0,0.0,Advertising
+Intershop,5,6e-05,0.0,0.0,Ecommerce
+Jalios,5,6e-05,0.0,0.0,CMS
+Jotform,5,6e-05,0.0,0.0,Form builders
+K2,5,6e-05,0.0,0.0,Miscellaneous
+LeadPages,5,6e-05,0.0,0.0,Page builders
+Lovable,5,6e-05,0.00012,0.0,CMS
+MapPress,5,6e-05,0.0,0.0,Widgets; WordPress plugins
+Medium,5,6e-05,0.00012,0.00132,Blogs
+Meteor,5,6e-05,0.0,0.0,JavaScript frameworks; Web frameworks
+Microsoft Word,5,6e-05,0.0,0.0,Editors
+MizbanCloud,5,6e-05,0.00012,0.0,CDN
+Moast,5,6e-05,0.0,0.0,Marketing automation
+OpenBSD httpd,5,6e-05,0.0,0.0,Web servers
+OpenLayers,5,6e-05,0.0,0.0,Maps
+OpenNemas,5,6e-05,0.0,0.0,CMS
+OutSystems,5,6e-05,0.0,0.0,Development
+POWR,5,6e-05,0.0,0.0,Widgets
+PathFactory,5,6e-05,0.00012,0.0,Marketing automation
+Permutive,5,6e-05,0.0,0.0,Miscellaneous
+PieEye,5,6e-05,0.0,0.0,Cookie compliance
+Polyfill,5,6e-05,0.00012,0.0,JavaScript libraries
+PushAlert,5,6e-05,0.0,0.0,Marketing automation
+PushEngage,5,6e-05,0.0,0.0,Marketing automation
+QuickCEP,5,6e-05,0.0,0.0,Live chat
+Rich Plugins Reviews,5,6e-05,0.0,0.0,WordPress plugins; Reviews
+RoadRunner,5,6e-05,0.00012,0.0,Web servers
+SEO Manager,5,6e-05,0.0,0.0,Search engines
+Salesforce Desk,5,6e-05,0.0,0.0,CRM
+Salesforce Experience Cloud,5,6e-05,0.0,0.0,CRM
+Shopify Buy Button,5,6e-05,0.0,0.0,Shopify apps
+Showdown,5,6e-05,0.0,0.0,JavaScript libraries
+Sizmek,5,6e-05,0.0,0.0,Advertising
+Skai,5,6e-05,0.00024,0.00132,Analytics
+SkyVerge,5,6e-05,0.0,0.0,Payment processors
+SparkLoop,5,6e-05,0.0,0.0,Referral marketing
+Starlet,5,6e-05,0.0,0.0,Web servers
+Stay AI,5,6e-05,0.0,0.0,Ecommerce
+Swiffy Slider,5,6e-05,0.0,0.0,JavaScript libraries
+Syte,5,6e-05,0.0,0.0,Personalisation; Search engines
+Taggrs.io,5,6e-05,0.0,0.0,Tag managers
+Twenty Thirteen,5,6e-05,0.00012,0.0,WordPress themes
+Typer.js,5,6e-05,0.00012,0.0,JavaScript libraries
+Uploadcare,5,6e-05,0.0,0.0,CDN
+VDX.tv,5,6e-05,0.0,0.0,Advertising
+Vercel Speed Insights,5,6e-05,0.00012,0.0,Analytics
+Vuture,5,6e-05,0.0,0.0,Marketing automation
+WP Google Map Plugin,5,6e-05,0.0,0.0,WordPress plugins; Maps
+Wake Commerce,5,6e-05,0.0,0.0,Ecommerce
+eWAY Payments,5,6e-05,0.00012,0.0,Payment processors
+jQuery Payment,5,6e-05,0.0,0.0,Payment processors
+Accesso,4,5e-05,0.0,0.0,Ecommerce; Appointment scheduling
+Acquia Site Studio,4,5e-05,0.0,0.0,Page builders
+AdNabu,4,5e-05,0.0,0.0,Shopify apps
+Albacross,4,5e-05,0.0,0.0,Analytics; Retargeting
+Amap,4,5e-05,0.00012,0.0,Maps
+Angular Material,4,5e-05,0.0,0.0,UI frameworks
+AnyClip,4,5e-05,0.00024,0.0,Advertising
+ArtsAI,4,5e-05,0.0,0.0,Advertising
+Aruba.it,4,5e-05,0.0,0.0,Hosting; PaaS
+Astute Solutions,4,5e-05,0.0,0.0,CRM
+BDOW,4,5e-05,0.0,0.0,Widgets; Marketing automation
+Bazaarvoice Curation,4,5e-05,0.0,0.0,Content curation
+Booking.com,4,5e-05,0.0,0.0,Affiliate programs
+ButterCMS,4,5e-05,0.0,0.0,CMS
+CARTO Analytics,4,5e-05,0.0,0.0,Maps
+Caroda,4,5e-05,0.0,0.0,Advertising
+Chatway,4,5e-05,0.0,0.0,Live chat
+Codetipi,4,5e-05,0.0,0.0,WordPress themes; WordPress plugins
+Conduit,4,5e-05,0.0,0.0,Development
+Creativ.eMail,4,5e-05,0.0,0.0,WordPress plugins; Email
+Decibel,4,5e-05,0.00012,0.0,Analytics; A/B Testing
+Dimensions AI,4,5e-05,0.00037,0.0,Databases
+DonorPerfect,4,5e-05,0.0,0.0,Fundraising & donations
+EC-CUBE,4,5e-05,0.0,0.0,Ecommerce
+Ektron CMS,4,5e-05,0.0,0.0,CMS
+Ellucian CRM Recruit,4,5e-05,0.0,0.0,CRM; Recruitment & staffing
+Five9,4,5e-05,0.0,0.0,Live chat
+Flexmail,4,5e-05,0.0,0.0,Email; Marketing automation
+Fomo,4,5e-05,0.0,0.0,Marketing automation
+Format,4,5e-05,0.0,0.0,CMS
+Foursixty,4,5e-05,0.0,0.0,Content curation
+FreakOut,4,5e-05,0.00037,0.0,Advertising
+GiveSmart,4,5e-05,0.0,0.0,Fundraising & donations
+Glia,4,5e-05,0.0,0.0,Live chat
+Google Web Toolkit,4,5e-05,0.00012,0.0,Web frameworks
+Hestia,4,5e-05,0.0,0.0,WordPress themes
+Highstock,4,5e-05,0.00012,0.0,JavaScript graphics
+ISAY,4,5e-05,0.0,0.0,CMS
+Imagely NextGEN Gallery,4,5e-05,0.0,0.0,WordPress plugins; Photo galleries
+JANet,4,5e-05,0.00012,0.0,Affiliate programs
+Kendo UI,4,5e-05,0.0,0.0,UI frameworks
+Kevel,4,5e-05,0.0,0.0,Advertising
+Lede,4,5e-05,0.0,0.0,CMS
+Loggly,4,5e-05,0.00012,0.0,Analytics
+Mega,4,5e-05,0.0,0.0,Marketing automation
+Mesmerize Companion,4,5e-05,0.0,0.0,Widgets; WordPress plugins
+Mobirise,4,5e-05,0.0,0.0,Page builders
+Molin AI,4,5e-05,0.0,0.0,CRM
+Naive UI,4,5e-05,0.0,0.0,UI frameworks
+Negate,4,5e-05,0.0,0.0,Security
+Nemu,4,5e-05,0.0,0.0,Analytics
+Nextra,4,5e-05,0.0,0.0,Static site generator
+Nicepage,4,5e-05,0.0,0.0,Page builders
+Okendo,4,5e-05,0.0,0.0,Reviews; Shopify apps
+Omnisend,4,5e-05,0.0,0.0,Marketing automation; Email
+OneCause,4,5e-05,0.0,0.0,Fundraising & donations
+OpenPanel,4,5e-05,0.0,0.0,Analytics
+Optimizely Commerce,4,5e-05,0.0,0.0,Ecommerce
+PIXIjs,4,5e-05,0.00012,0.0,JavaScript graphics
+Pandectes,4,5e-05,0.0,0.0,Cookie compliance; Shopify apps
+Pico CSS,4,5e-05,0.0,0.0,UI frameworks
+Planet,4,5e-05,0.0,0.0,Feed readers
+Premion,4,5e-05,0.0,0.0,Advertising
+PukiWiki,4,5e-05,0.0,0.0,Wikis
+Pygments,4,5e-05,0.0,0.0,Miscellaneous
+Razorpay,4,5e-05,0.0,0.0,Payment processors
+ReCaptcha v2 for Contact Form 7,4,5e-05,0.00012,0.0,WordPress plugins
+Refersion,4,5e-05,0.0,0.0,Affiliate programs; Advertising
+RichRelevance,4,5e-05,0.0,0.0,Personalisation
+Rudderstack,4,5e-05,0.00012,0.0,Customer data platform
+Sails.js,4,5e-05,0.00012,0.0,Web frameworks
+Sections.design Shopify App Optimization,4,5e-05,0.0,0.0,Performance; Shopify apps
+Semplice,4,5e-05,0.0,0.0,WordPress themes; Page builders
+Sevio,4,5e-05,0.00012,0.0,Advertising
+Shepherd,4,5e-05,0.0,0.0,JavaScript libraries
+Skitter,4,5e-05,0.0,0.0,JavaScript libraries
+Slimbox,4,5e-05,0.0,0.0,JavaScript libraries
+SnapEngage,4,5e-05,0.0,0.0,Live chat
+SpeedyCache,4,5e-05,0.00012,0.0,WordPress plugins; Caching
+Sphinx,4,5e-05,0.00012,0.0,Documentation
+Spline,4,5e-05,0.0,0.0,JavaScript graphics
+Stamped,4,5e-05,0.0,0.0,Reviews
+Statsig,4,5e-05,0.00037,0.00265,Analytics; Feature management
+Summernote,4,5e-05,0.0,0.0,Editors
+Sumo,4,5e-05,0.0,0.0,Widgets; Marketing automation
+Swup,4,5e-05,0.0,0.0,JavaScript libraries
+Syncfusion,4,5e-05,0.0,0.0,JavaScript libraries
+Tableau,4,5e-05,0.00012,0.0,Analytics
+Think Up Themes Consulting,4,5e-05,0.0,0.0,WordPress themes
+ThreatMetrix,4,5e-05,0.00012,0.0,Security; Browser fingerprinting
+Trbo,4,5e-05,0.0,0.0,A/B Testing; Personalisation
+Trendemon,4,5e-05,0.00012,0.00132,Personalisation
+Twitter Ads,4,5e-05,0.00012,0.0,Advertising
+Uplynk,4,5e-05,0.00012,0.0,Media servers
+Varbase,4,5e-05,0.0,0.0,CMS
+Wake,4,5e-05,0.0,0.0,Ecommerce
+WebSocket,4,5e-05,0.00012,0.0,Miscellaneous
+Weblication,4,5e-05,0.0,0.0,CMS
+Webyn,4,5e-05,0.0,0.0,Personalisation
+WiderPlanet,4,5e-05,0.0,0.0,Advertising
+Woltlab Community Framework,4,5e-05,0.0,0.0,CMS
+XSLT,4,5e-05,0.0,0.0,Programming languages
+Zonos,4,5e-05,0.0,0.0,Cross border ecommerce
+Zope,4,5e-05,0.00012,0.0,Web servers
+amoCRM,4,5e-05,0.00024,0.0,CRM
+decimal.js,4,5e-05,0.00012,0.0,JavaScript libraries
+eZ Publish,4,5e-05,0.0,0.0,CMS; Ecommerce
+3Q,3,4e-05,0.0,0.0,Video players
+Accentuate Custom Fields,3,4e-05,0.0,0.0,Shopify apps
+Acuity Scheduling,3,4e-05,0.00012,0.0,Appointment scheduling
+AdCalls,3,4e-05,0.0,0.0,Analytics
+AdGrid,3,4e-05,0.0,0.0,Advertising
+Adobe ColdFusion,3,4e-05,0.0,0.0,Web frameworks
+Adobe Edge Web Fonts,3,4e-05,0.0,0.0,Font scripts
+Adoric,3,4e-05,0.00012,0.0,Personalisation
+Affiliate Future,3,4e-05,0.0,0.0,Affiliate programs
+AlertifyJS,3,4e-05,0.0,0.0,JavaScript frameworks
+Alimama,3,4e-05,0.00012,0.00132,Marketing automation
+Allyable,3,4e-05,0.00012,0.0,Accessibility
+Apollo,3,4e-05,0.00024,0.0,JavaScript libraries
+Appcues,3,4e-05,0.00024,0.0,User onboarding
+Auth0 Lock,3,4e-05,0.0,0.0,Authentication
+Automizely,3,4e-05,0.0,0.0,Marketing automation
+Backdrop,3,4e-05,0.00012,0.0,CMS
+Bitmovin,3,4e-05,0.0,0.0,Video players
+Bolt CMS,3,4e-05,0.0,0.0,CMS
+Booking.com widget,3,4e-05,0.0,0.0,Widgets
+Botble CMS,3,4e-05,0.0,0.0,CMS; Ecommerce
+Breezy HR,3,4e-05,0.0,0.0,Recruitment & staffing
+Brizy WordPress,3,4e-05,0.0,0.0,Page builders; WordPress plugins
+Bsale,3,4e-05,0.0,0.0,Ecommerce
+Burst,3,4e-05,0.0,0.0,Analytics
+Buy with Prime,3,4e-05,0.0,0.0,Miscellaneous
+CivicPlus,3,4e-05,0.0,0.0,CMS
+Clever,3,4e-05,0.00024,0.00132,LMS
+ClickDimensions,3,4e-05,0.0,0.0,Marketing automation
+Cloudflare Turnstile for WooCommerce,3,4e-05,0.0,0.0,WordPress plugins
+Colibri WP,3,4e-05,0.00012,0.0,WordPress themes; Page builders
+Conversion Bear,3,4e-05,0.0,0.0,Shopify themes
+ConveyThis,3,4e-05,0.0,0.0,Translation
+Cookie Seal,3,4e-05,0.0,0.0,Cookie compliance
+CookieBAR,3,4e-05,0.0,0.0,Cookie compliance
+Core Framework,3,4e-05,0.0,0.0,WordPress plugins
+CrownPeak,3,4e-05,0.0,0.0,CMS; Miscellaneous
+Dema,3,4e-05,0.0,0.0,Analytics
+Disqus,3,4e-05,0.0,0.0,Comment systems
+Django CMS,3,4e-05,0.00012,0.0,CMS
+EX.CO,3,4e-05,0.00012,0.0,Widgets
+EasyUI,3,4e-05,0.0,0.0,UI frameworks
+Easyling,3,4e-05,0.0,0.0,Translation
+EmbedSocial,3,4e-05,0.0,0.0,Widgets
+Filestack,3,4e-05,0.0,0.0,CDN
+Formsite,3,4e-05,0.0,0.0,Form builders
+Foxy.io,3,4e-05,0.0,0.0,Ecommerce
+Front Chat,3,4e-05,0.00012,0.0,Live chat
+Frosmo,3,4e-05,0.00012,0.0,Marketing automation; A/B Testing
+Funraise,3,4e-05,0.00012,0.0,Fundraising & donations
+GetButton,3,4e-05,0.0,0.0,Widgets; Live chat
+GetResponse,3,4e-05,0.0,0.0,Marketing automation; Email
+GetTerms,3,4e-05,0.0,0.0,Documentation
+Gijgo,3,4e-05,0.0,0.0,JavaScript libraries
+GitLab,3,4e-05,0.00024,0.00132,Issue trackers; Development
+Glofox,3,4e-05,0.0,0.0,Appointment scheduling
+GoAffPro,3,4e-05,0.0,0.0,Affiliate programs
+Google Forms,3,4e-05,0.0,0.0,Form builders
+HTML5 Media,3,4e-05,0.0,0.0,JavaScript libraries
+Haptik,3,4e-05,0.0,0.0,Live chat
+Hello Retail,3,4e-05,0.0,0.0,Personalisation
+HikeOrders,3,4e-05,0.0,0.0,Accessibility
+IBM HTTP Server,3,4e-05,0.00012,0.0,Web servers
+IPinfo,3,4e-05,0.00012,0.0,Geolocation
+ImageEngine,3,4e-05,0.0,0.0,CDN; Performance
+Inspectlet,3,4e-05,0.00012,0.0,Analytics
+InstantClick,3,4e-05,0.0,0.0,JavaScript libraries; Performance
+InterRed,3,4e-05,0.00012,0.0,CMS
+Jadu,3,4e-05,0.0,0.0,CMS
+JouwWeb,3,4e-05,0.0,0.0,CMS; Page builders
+Kapa.ai,3,4e-05,0.00012,0.0,Search engines
+Keap,3,4e-05,0.0,0.0,CRM
+Kuroco,3,4e-05,0.0,0.0,Development
+LoginRadius,3,4e-05,0.00012,0.0,Authentication
+Lozad.js,3,4e-05,0.0,0.0,JavaScript libraries; Performance
+MachoThemes NewsMag,3,4e-05,0.0,0.0,WordPress themes
+MapLibre GL JS,3,4e-05,0.0,0.0,Maps
+Mappedin,3,4e-05,0.0,0.0,Maps
+Marionette.js,3,4e-05,0.0,0.0,JavaScript frameworks
+Marko,3,4e-05,0.0,0.0,Web frameworks; UI frameworks
+Metricool,3,4e-05,0.0,0.0,Analytics
+Microsoft Clarity,3,4e-05,0.00012,0.00132,Analytics
+Mint,3,4e-05,0.0,0.0,Analytics
+MoinAI,3,4e-05,0.0,0.0,Live chat
+Movable Type,3,4e-05,0.0,0.0,CMS
+MudBlazor,3,4e-05,0.0,0.0,UI frameworks
+MyBB,3,4e-05,0.00012,0.0,Message boards
+MyCred,3,4e-05,0.0,0.0,Loyalty & rewards
+MysteryThemes News Portal,3,4e-05,0.0,0.0,WordPress themes
+Navegg,3,4e-05,0.0,0.0,Analytics
+Nexcess,3,4e-05,0.0,0.0,PaaS; Hosting
+Northbeam,3,4e-05,0.0,0.0,Analytics
+Ocular,3,4e-05,0.0,0.0,Livestreaming
+Open Journal Systems,3,4e-05,0.0,0.0,DMS
+Oracle Application Server,3,4e-05,0.0,0.0,Web servers
+Overwolf,3,4e-05,0.0,0.0,Development
+PageLayer,3,4e-05,0.00012,0.0,Widgets; WordPress plugins
+Pannellum,3,4e-05,0.0,0.0,JavaScript libraries
+Personizely,3,4e-05,0.0,0.0,Personalisation
+Phenom,3,4e-05,0.0,0.0,Recruitment & staffing
+Podium,3,4e-05,0.0,0.0,Widgets; Live chat
+PressMaximum Customify,3,4e-05,0.0,0.0,WordPress themes
+Privy,3,4e-05,0.0,0.0,Marketing automation; Email
+Proximis Unified Commerce,3,4e-05,0.0,0.0,Ecommerce; CMS
+Pushnami,3,4e-05,0.0,0.0,Marketing automation
+Quarto,3,4e-05,0.0,0.0,Static site generator
+Quotemedia,3,4e-05,0.0,0.0,Analytics
+Recurly,3,4e-05,0.00012,0.0,Payment processors
+Redicom,3,4e-05,0.0,0.0,Ecommerce
+ReferralCandy,3,4e-05,0.0,0.0,Referral marketing; Loyalty & rewards
+Releasit COD Form & Upsells,3,4e-05,0.0,0.0,Shopify apps
+Riot,3,4e-05,0.0,0.0,JavaScript frameworks
+Rumble,3,4e-05,0.0,0.0,Video players
+SUSE,3,4e-05,0.0,0.0,Operating systems
+Sched,3,4e-05,0.00012,0.0,Appointment scheduling
+Scoop.it,3,4e-05,0.0,0.0,Content curation
+Scully,3,4e-05,0.0,0.0,Static site generator
+Segmentify,3,4e-05,0.0,0.0,Search engines; Customer data platform; Personalisation
+Send,3,4e-05,0.0,0.0,Marketing automation
+Seravo,3,4e-05,0.00012,0.0,PaaS; Hosting
+Shipup,3,4e-05,0.0,0.0,Shipping carriers
+SimplyBook.me,3,4e-05,0.0,0.0,Appointment scheduling
+SiteOrigin Vantage,3,4e-05,0.0,0.0,WordPress themes
+SitePad,3,4e-05,0.00012,0.0,Static site generator
+Societe des Avis Garantis,3,4e-05,0.0,0.0,WordPress plugins; Reviews
+SpeedSize,3,4e-05,0.0,0.0,Performance
+Split,3,4e-05,0.0,0.0,Feature management; A/B Testing
+Sprocket,3,4e-05,0.0,0.0,Analytics
+Statuspal,3,4e-05,0.0,0.0,Issue trackers
+StoryStream,3,4e-05,0.0,0.0,Content curation
+Subversion,3,4e-05,0.0,0.0,Development
+Supersized,3,4e-05,0.0,0.0,JavaScript graphics
+Tachyons,3,4e-05,0.0,0.0,UI frameworks
+Tagembed,3,4e-05,0.00012,0.0,Content curation; Widgets
+Tebra,3,4e-05,0.0,0.0,CRM
+Termly,3,4e-05,0.00012,0.0,Cookie compliance
+Thrive Leads,3,4e-05,0.0,0.0,WordPress plugins
+Thrive Ultimatum,3,4e-05,0.0,0.0,WordPress plugins
+Timify,3,4e-05,0.0,0.0,Appointment scheduling
+TornadoServer,3,4e-05,0.0,0.0,Web servers
+Transistor.fm,3,4e-05,0.0,0.0,Widgets
+Trove Recommerce,3,4e-05,0.0,0.0,Ecommerce
+Twenty Eleven,3,4e-05,0.0,0.0,WordPress themes
+Typesense,3,4e-05,0.0,0.0,Search engines
+UserReport,3,4e-05,0.0,0.0,Issue trackers; Surveys
+Usizy,3,4e-05,0.0,0.0,Personalisation
+VKUI,3,4e-05,0.00024,0.00132,UI frameworks
+Verisign,3,4e-05,0.0,0.0,Domain parking
+Vue Storefront,3,4e-05,0.0,0.0,Ecommerce frontends
+WP-Statistics,3,4e-05,0.0,0.0,Analytics; WordPress plugins
+WalkMe,3,4e-05,0.00012,0.0,User onboarding
+WeBlocks,3,4e-05,0.00024,0.0,JavaScript frameworks
+WebAdministrator CMS,3,4e-05,0.0,0.0,CMS
+Websale,3,4e-05,0.0,0.0,Ecommerce
+Websocket,3,4e-05,0.00012,0.0,Miscellaneous
+Wfolio,3,4e-05,0.0,0.0,Photo galleries
+Widde,3,4e-05,0.0,0.0,Video players
+Wootric,3,4e-05,0.0,0.0,Customer data platform
+XGen Ai,3,4e-05,0.0,0.0,Personalisation
+XRegExp,3,4e-05,0.0,0.0,JavaScript libraries
+XYZScripts,3,4e-05,0.0,0.0,Miscellaneous
+ZendApps,3,4e-05,0.0,0.0,Shopify apps
+Zimbra,3,4e-05,0.0,0.0,Webmail
+a-blog cms,3,4e-05,0.0,0.0,CMS
+autoComplete.js,3,4e-05,0.0,0.0,JavaScript libraries
+emBlue,3,4e-05,0.0,0.0,Marketing automation; Email
+mod_fastcgi,3,4e-05,0.0,0.0,Web server extensions
+plentymarkets,3,4e-05,0.0,0.0,Ecommerce
+xCharts,3,4e-05,0.0,0.0,JavaScript graphics
+A-Frame,2,2e-05,0.0,0.0,JavaScript graphics
+AFThemes CoverNews,2,2e-05,0.0,0.0,WordPress themes
+ActivEngage,2,2e-05,0.0,0.0,Live chat
+Adara,2,2e-05,0.0,0.0,Advertising
+Adition,2,2e-05,0.0,0.0,Advertising
+AdonisJS,2,2e-05,0.0,0.0,Web frameworks
+Airee,2,2e-05,0.0,0.0,CDN
+Akka HTTP,2,2e-05,0.00024,0.0,Web frameworks; Web servers
+Amobee,2,2e-05,0.0,0.0,Advertising
+AnnounceKit,2,2e-05,0.0,0.0,Feed readers
+ApexPages,2,2e-05,0.00012,0.0,Page builders
+Arco Design Vue,2,2e-05,0.0,0.0,UI frameworks
+Asciidoctor,2,2e-05,0.0,0.0,Documentation
+Atlassian Bitbucket,2,2e-05,0.0,0.0,Development
+Bambuser,2,2e-05,0.0,0.0,Livestreaming
+Beae,2,2e-05,0.0,0.0,Page builders
+Beamery,2,2e-05,0.0,0.0,Recruitment & staffing
+Benchmark,2,2e-05,0.0,0.0,Email
+Better Stack,2,2e-05,0.0,0.0,Issue trackers
+Bettermode,2,2e-05,0.0,0.0,CRM
+BigPoint,2,2e-05,0.0,0.0,Media servers
+Bookly,2,2e-05,0.0,0.0,Appointment scheduling; WordPress plugins
+Booster Page Speed Optimizer,2,2e-05,0.0,0.0,Shopify apps; Performance
+Branch,2,2e-05,0.0,0.0,Marketing automation; Analytics
+Braze,2,2e-05,0.0,0.0,Marketing automation; Analytics
+BridgerPay,2,2e-05,0.0,0.0,Payment processors
+Cartful,2,2e-05,0.0,0.0,Personalisation
+Caspio,2,2e-05,0.0,0.0,Page builders
+Castle,2,2e-05,0.0,0.0,Analytics
+CherryPy,2,2e-05,0.0,0.0,Web servers
+CleanTalk,2,2e-05,0.00012,0.0,Security
+Clearbit Reveal,2,2e-05,0.00024,0.00132,Analytics
+Clearout,2,2e-05,0.0,0.0,Email
+Clearpay,2,2e-05,0.0,0.0,Payment processors; Buy now pay later
+Clever Advertising,2,2e-05,0.0,0.0,Advertising
+ClustrMaps Widget,2,2e-05,0.0,0.0,Maps
+Collective Audience,2,2e-05,0.0,0.0,Advertising
+ComplyAuto,2,2e-05,0.0,0.0,Security
+ConvertFlow,2,2e-05,0.00012,0.0,Analytics; A/B Testing
+Convertful,2,2e-05,0.0,0.0,Marketing automation
+DPlayer,2,2e-05,0.0,0.0,Video players
+Dart,2,2e-05,0.00012,0.0,Programming languages
+Datastar,2,2e-05,0.0,0.0,JavaScript frameworks
+Digest,2,2e-05,0.0,0.0,Security
+Digistore24,2,2e-05,0.0,0.0,Affiliate programs
+Digizuite,2,2e-05,0.0,0.0,Digital asset management
+Doppler,2,2e-05,0.0,0.0,Email
+Doxygen,2,2e-05,0.00012,0.0,Documentation
+DropInBlog,2,2e-05,0.0,0.0,Blogs
+Dynamics.js,2,2e-05,0.0,0.0,JavaScript libraries
+Element,2,2e-05,0.0,0.0,Live chat
+EmailJS,2,2e-05,0.0,0.0,Email
+Emplifi UGC,2,2e-05,0.0,0.0,Content curation
+Enable,2,2e-05,0.0,0.0,Accessibility
+EspoCRM,2,2e-05,0.00012,0.0,CRM
+ExtendThemes Mesmerize,2,2e-05,0.0,0.0,WordPress themes
+FastSpring,2,2e-05,0.0,0.0,Ecommerce; Payment processors
+Fillout,2,2e-05,0.0,0.0,Widgets; Form builders
+Finsweet,2,2e-05,0.0,0.0,Page builders
+Flable,2,2e-05,0.0,0.0,Marketing automation
+Flask,2,2e-05,0.0,0.0,Web frameworks; Web servers
+Fohr,2,2e-05,0.00012,0.0,Marketing automation
+FooPlugins FooGallery,2,2e-05,0.0,0.0,WordPress plugins; Photo galleries
+Fraud Blocker,2,2e-05,0.0,0.0,Security
+Front AI,2,2e-05,0.0,0.0,Live chat
+Frontity,2,2e-05,0.0,0.0,JavaScript frameworks; Web frameworks
+Gatsby Cloud Image CDN,2,2e-05,0.0,0.0,CDN
+Gelato,2,2e-05,0.0,0.0,Ecommerce
+GitBook,2,2e-05,0.0,0.0,Documentation
+GivingFuel,2,2e-05,0.0,0.0,Fundraising & donations
+Globo Also Bought,2,2e-05,0.0,0.0,Shopify apps
+Glopal,2,2e-05,0.0,0.0,Cross border ecommerce
+Griddo,2,2e-05,0.0,0.0,CMS
+Gridsome,2,2e-05,0.0,0.0,Static site generator
+GroupBy,2,2e-05,0.0,0.0,Search engines
+Gumroad,2,2e-05,0.0,0.0,Ecommerce
+H2O,2,2e-05,0.0,0.0,Web servers
+Hackle,2,2e-05,0.0,0.0,A/B Testing; Feature management; Analytics; Marketing automation; CRM
+Halo,2,2e-05,0.0,0.0,CMS; Blogs
+Heap,2,2e-05,0.0,0.0,Analytics
+HubSpot Analytics,2,2e-05,0.0,0.0,Analytics
+Humblytics,2,2e-05,0.0,0.0,Analytics
+Hyros,2,2e-05,0.00024,0.0,Analytics
+InMoment,2,2e-05,0.0,0.0,Analytics; Surveys
+Indeed,2,2e-05,0.0,0.0,Recruitment & staffing
+Informizely,2,2e-05,0.0,0.0,Surveys
+Innovid Advertising Measurement,2,2e-05,0.0,0.0,Advertising
+JBoss Application Server,2,2e-05,0.0,0.0,Web servers
+JazzHR,2,2e-05,0.0,0.0,Recruitment & staffing
+Kindful,2,2e-05,0.0,0.0,Fundraising & donations
+Kirby,2,2e-05,0.00012,0.0,CMS
+Klaviyo Forms,2,2e-05,0.0,0.0,Form builders
+Konduto,2,2e-05,0.0,0.0,Security
+KueskiPay,2,2e-05,0.0,0.0,Payment processors; Buy now pay later
+Ladipage,2,2e-05,0.0,0.0,Page builders
+Lightning,2,2e-05,0.0,0.0,WordPress themes
+Linx Impulse,2,2e-05,0.0,0.0,Retargeting; Personalisation
+Litium,2,2e-05,0.0,0.0,Ecommerce
+Maestra,2,2e-05,0.0,0.0,Marketing automation
+MailOptin,2,2e-05,0.0,0.0,Widgets; WordPress plugins
+Mainstay,2,2e-05,0.0,0.0,Live chat; CRM
+MakeShop,2,2e-05,0.0,0.0,Ecommerce
+Makeswift,2,2e-05,0.00012,0.0,Page builders
+Mapplic,2,2e-05,0.0,0.0,Maps
+Maptiler,2,2e-05,0.0,0.0,Maps
+Meks Simple Flickr Widget,2,2e-05,0.0,0.0,Widgets; WordPress plugins
+Melibo,2,2e-05,0.0,0.0,Live chat
+Microsoft Excel,2,2e-05,0.0,0.0,Editors
+Minted,2,2e-05,0.0,0.0,Ecommerce
+Mirai,2,2e-05,0.0,0.0,CRM
+Mithril,2,2e-05,0.0,0.0,JavaScript frameworks; JavaScript libraries
+MoinMoin,2,2e-05,0.0,0.0,Wikis
+Moon,2,2e-05,0.00012,0.0,JavaScript frameworks
+Mul-Pay,2,2e-05,0.0,0.0,Payment processors
+Mulberry,2,2e-05,0.00012,0.0,Widgets
+NProgress,2,2e-05,0.0,0.0,JavaScript libraries
+Navidium Shipping Protection,2,2e-05,0.0,0.0,Widgets
+Neon CRM,2,2e-05,0.0,0.0,CRM; Fundraising & donations
+NextGEN Gallery,2,2e-05,0.0,0.0,Photo galleries; WordPress plugins
+Nextcloud,2,2e-05,0.0,0.0,Digital asset management; Miscellaneous
+Nukeviet CMS,2,2e-05,0.0,0.0,CMS
+Ochanoko,2,2e-05,0.0,0.0,Ecommerce
+Offline.js,2,2e-05,0.0,0.0,JavaScript libraries
+OneCommerce,2,2e-05,0.0,0.0,Ecommerce
+OneTag,2,2e-05,0.00012,0.0,Advertising
+Onepage,2,2e-05,0.0,0.0,Page builders
+Open-Xchange App Suite,2,2e-05,0.0,0.0,Webmail; Email
+Oracle HTTP Server,2,2e-05,0.0,0.0,Web servers
+OrbitFox,2,2e-05,0.0,0.0,WordPress plugins
+PDF Embedder,2,2e-05,0.0,0.0,Widgets; WordPress plugins
+PayPal Credit,2,2e-05,0.0,0.0,Buy now pay later
+Paymentus,2,2e-05,0.0,0.0,Payment processors
+PeerTube,2,2e-05,0.0,0.0,Message boards
+Pepperjam,2,2e-05,0.0,0.0,Affiliate programs
+Philomena,2,2e-05,0.0,0.0,Message boards
+Phlox,2,2e-05,0.0,0.0,WordPress themes
+PhotoShelter,2,2e-05,0.00012,0.0,CMS; Ecommerce
+Pixlee TurnTo,2,2e-05,0.0,0.0,Content curation
+Plenigo,2,2e-05,0.0,0.0,Payment processors
+Plotly,2,2e-05,0.0,0.0,JavaScript graphics
+Postscript,2,2e-05,0.0,0.0,Marketing automation
+PowerSchool,2,2e-05,0.00012,0.0,LMS
+Preline UI,2,2e-05,0.0,0.0,UI frameworks
+Press Hueman,2,2e-05,0.0,0.0,WordPress themes
+Privasee,2,2e-05,0.0,0.0,Cookie compliance
+Privy App,2,2e-05,0.0,0.0,Shopify apps
+Probance,2,2e-05,0.0,0.0,Marketing automation
+Prom,2,2e-05,0.00012,0.0,Ecommerce
+PublishPress Blocks,2,2e-05,0.0,0.0,WordPress plugins
+Publishrr,2,2e-05,0.0,0.0,CMS
+PushAd,2,2e-05,0.0,0.0,Widgets
+PythonAnywhere,2,2e-05,0.0,0.0,PaaS; Hosting
+Qbrick,2,2e-05,0.0,0.0,Advertising
+Rakuten,2,2e-05,0.0,0.0,Affiliate programs
+Rapid Search,2,2e-05,0.0,0.0,Shopify apps
+React Redux,2,2e-05,0.0,0.0,JavaScript frameworks
+Readymag,2,2e-05,0.0,0.0,Page builders
+Reddit Ads,2,2e-05,0.0,0.0,Advertising
+Redux,2,2e-05,0.0,0.0,JavaScript frameworks
+Reshop,2,2e-05,0.0,0.0,Returns
+Resin,2,2e-05,0.0,0.0,Web servers
+Retail Rocket,2,2e-05,0.0,0.0,Personalisation
+RoundCube,2,2e-05,0.0,0.0,Webmail
+Ruffle,2,2e-05,0.0,0.0,Video players
+Rybbit,2,2e-05,0.0,0.0,Analytics
+SabaVision,2,2e-05,0.00024,0.0,Advertising
+SalesFire,2,2e-05,0.0,0.0,Personalisation; Search engines
+Sauce Social Commerce,2,2e-05,0.0,0.0,Ecommerce
+Seel,2,2e-05,0.0,0.0,Returns
+Segment,2,2e-05,0.0,0.0,Customer data platform
+SendOwl,2,2e-05,0.0,0.0,Payment processors
+SharpSpring,2,2e-05,0.0,0.0,Marketing automation
+ShinyStat,2,2e-05,0.0,0.0,Analytics
+Shoptet,2,2e-05,0.0,0.0,Ecommerce
+SidePanda,2,2e-05,0.0,0.0,Ecommerce
+SimpleHTTP,2,2e-05,0.0,0.0,Web servers
+SiteSpect,2,2e-05,0.0,0.0,A/B Testing
+Skolengo,2,2e-05,0.0,0.0,CMS; LMS
+Skool,2,2e-05,0.0,0.0,CMS
+Solitics,2,2e-05,0.0,0.0,Marketing automation
+Solusquare OmniCommerce Cloud,2,2e-05,0.0,0.0,Ecommerce
+Sovrn,2,2e-05,0.0,0.0,Advertising
+Sprii,2,2e-05,0.0,0.0,Ecommerce
+Sprinklr,2,2e-05,0.0,0.0,CRM
+Spryker,2,2e-05,0.0,0.0,Ecommerce; PaaS
+Starlight,2,2e-05,0.0,0.0,Documentation; Static site generator
+Status.io,2,2e-05,0.0,0.0,Issue trackers
+Stylitics,2,2e-05,0.0,0.0,Marketing automation
+TRUENDO,2,2e-05,0.0,0.0,Cookie compliance
+TVSquared,2,2e-05,0.0,0.0,Advertising
+TeamUp,2,2e-05,0.0,0.0,Appointment scheduling
+Tebex,2,2e-05,0.00012,0.0,Ecommerce
+TechTarget,2,2e-05,0.0,0.0,Documentation
+Thrive Comments,2,2e-05,0.0,0.0,WordPress plugins
+Thrive Quiz Builder,2,2e-05,0.0,0.0,WordPress plugins
+Tipso,2,2e-05,0.0,0.0,JavaScript libraries
+Tiqets,2,2e-05,0.0,0.0,Widgets; Affiliate programs
+Tito,2,2e-05,0.0,0.0,Ticket booking
+Tradable Bits,2,2e-05,0.0,0.0,Marketing automation
+Tray,2,2e-05,0.0,0.0,Ecommerce
+TruValidate,2,2e-05,0.00024,0.00132,Security; Browser fingerprinting
+Trustspot,2,2e-05,0.0,0.0,Reviews
+Tryzens,2,2e-05,0.0,0.0,Development
+TurfJS,2,2e-05,0.0,0.0,JavaScript libraries
+TwistedWeb,2,2e-05,0.00012,0.0,Web servers
+Typecho,2,2e-05,0.0,0.0,Blogs
+Usersnap,2,2e-05,0.0,0.0,Issue trackers; Feature management
+Vera,2,2e-05,0.0,0.0,Cookie compliance
+Verifone 2Checkout,2,2e-05,0.0,0.0,Payment processors
+VerifyPass,2,2e-05,0.0,0.0,Widgets; Personalisation
+Vignette,2,2e-05,0.00012,0.0,CMS
+VuePress,2,2e-05,0.0,0.0,Static site generator
+Webinaris,2,2e-05,0.0,0.0,Marketing automation
+Welcart,2,2e-05,0.00012,0.0,Ecommerce; WordPress plugins
+Whatfix,2,2e-05,0.0,0.0,User onboarding
+WoowUp,2,2e-05,0.0,0.0,CRM
+WordPress Default,2,2e-05,0.00012,0.0,WordPress themes
+Wordfence Login Security,2,2e-05,0.0,0.0,WordPress plugins; Security
+XOOPS,2,2e-05,0.0,0.0,CMS
+Xajax,2,2e-05,0.00012,0.0,JavaScript libraries
+XpressEngine,2,2e-05,0.00012,0.0,CMS
+Xtra,2,2e-05,0.0,0.0,WordPress themes
+YUI Doc,2,2e-05,0.0,0.0,Documentation
+Youzan,2,2e-05,0.00012,0.0,Ecommerce
+ZK,2,2e-05,0.0,0.0,Web frameworks
+Zakra,2,2e-05,0.0,0.0,WordPress themes
+Zensical,2,2e-05,0.0,0.0,Documentation
+Zeppelin,2,2e-05,0.0,0.0,Marketing automation
+Zmags Creator,2,2e-05,0.0,0.0,Digital asset management
+Zoominfo,2,2e-05,0.0,0.0,Analytics
+cPanel,2,2e-05,0.0,0.0,Hosting panels
+chroma.js,2,2e-05,0.0,0.0,JavaScript libraries
+eSputnik,2,2e-05,0.0,0.0,Marketing automation; Customer data platform
+math.js,2,2e-05,0.0,0.0,JavaScript libraries
+mod_python,2,2e-05,0.0,0.0,Web server extensions
+mod_rack,2,2e-05,0.0,0.0,Web server extensions
+mod_rails,2,2e-05,0.0,0.0,Web server extensions
+plentyShop LTS,2,2e-05,0.0,0.0,Ecommerce
+sIFR,2,2e-05,0.0,0.0,Font scripts
+wpCache,2,2e-05,0.0,0.0,Caching; WordPress plugins
+2B Advice,1,1e-05,0.0,0.0,Cookie compliance
+5centsCDN,1,1e-05,0.0,0.0,CDN
+99minds,1,1e-05,0.0,0.0,Loyalty & rewards
+AMP for WordPress,1,1e-05,0.0,0.0,WordPress plugins
+AOLserver,1,1e-05,0.0,0.0,Web servers
+APPLOVIN,1,1e-05,0.0,0.0,Advertising
+Absorb,1,1e-05,0.0,0.0,LMS
+Acquia Personalization,1,1e-05,0.00012,0.0,Analytics; Personalisation
+AdGlare,1,1e-05,0.0,0.0,Advertising
+AdThrive,1,1e-05,0.0,0.0,Advertising
+Adloox,1,1e-05,0.0,0.0,Advertising
+Aedi,1,1e-05,0.0,0.0,Ecommerce
+AfterShip Returns Center,1,1e-05,0.0,0.0,Returns
+Akamai mPulse,1,1e-05,0.00012,0.00132,RUM
+Alexa Certified Site Metrics,1,1e-05,0.0,0.0,Analytics
+Amasty,1,1e-05,0.0,0.0,Ecommerce
+AndersNoren Baskerville,1,1e-05,0.0,0.0,WordPress themes
+Antee IPO,1,1e-05,0.0,0.0,CMS
+AnyChat,1,1e-05,0.0,0.0,Live chat
+Apiary,1,1e-05,0.0,0.0,Development
+Apisearch,1,1e-05,0.0,0.0,Search engines
+Apollo13Themes Rife,1,1e-05,0.0,0.0,WordPress themes
+ApplicantStack,1,1e-05,0.00012,0.0,Recruitment & staffing
+Appsflyer,1,1e-05,0.0,0.0,Analytics
+Apptus,1,1e-05,0.00012,0.0,Personalisation
+Appwrite,1,1e-05,0.0,0.0,Development
+Appy Pie Builder,1,1e-05,0.0,0.0,Page builders
+Armin,1,1e-05,0.0,0.0,CRM
+Asciinema,1,1e-05,0.00012,0.0,Video players
+AskNicely,1,1e-05,0.0,0.0,Reviews
+Astra Widgets,1,1e-05,0.0,0.0,WordPress plugins; Widgets
+Atlassian Jira Issue Collector,1,1e-05,0.0,0.0,Issue trackers; Development
+Audion,1,1e-05,0.00012,0.0,Advertising
+Aurelia,1,1e-05,0.0,0.0,JavaScript frameworks
+Azuriom,1,1e-05,0.0,0.0,CMS
+Babylist,1,1e-05,0.0,0.0,Widgets
+Back In Stock,1,1e-05,0.0,0.0,Shopify apps
+Baidu Search Box,1,1e-05,0.0,0.0,Search engines
+Barion,1,1e-05,0.0,0.0,Payment processors
+BaseKit,1,1e-05,0.0,0.0,Page builders
+Beam Impact,1,1e-05,0.0,0.0,Marketing automation
+Better Search,1,1e-05,0.0,0.0,WordPress plugins
+Beusable,1,1e-05,0.0,0.0,Analytics
+BigMarker,1,1e-05,0.0,0.0,Livestreaming
+Birdeye,1,1e-05,0.0,0.0,Marketing automation; Widgets
+BiteSpeed,1,1e-05,0.0,0.0,Shopify apps; Cart abandonment
+BizSpring,1,1e-05,0.0,0.0,Analytics
+Blendee,1,1e-05,0.00012,0.0,Marketing automation
+Blesta,1,1e-05,0.0,0.0,Ecommerce
+Bloomreach Discovery,1,1e-05,0.0,0.0,Search engines; A/B Testing
+Blue,1,1e-05,0.0,0.0,Retargeting
+Bluecore,1,1e-05,0.00012,0.0,Marketing automation; Email
+Bokeh,1,1e-05,0.0,0.0,JavaScript graphics
+Bold Commerce,1,1e-05,0.0,0.0,Personalisation
+Bold Page Builder,1,1e-05,0.0,0.0,WordPress plugins; Page builders
+BoldGrid,1,1e-05,0.0,0.0,CMS; Blogs; WordPress plugins
+Bomb Bomb,1,1e-05,0.0,0.0,CRM
+Boomerang,1,1e-05,0.00012,0.00132,JavaScript libraries; RUM
+Brafton,1,1e-05,0.0,0.0,Marketing automation
+Bridgetown,1,1e-05,0.0,0.0,Static site generator
+BrightEdge,1,1e-05,0.0,0.0,SEO
+Brink Commerce,1,1e-05,0.0,0.0,Ecommerce
+Brizy Cloud,1,1e-05,0.0,0.0,CMS; Page builders
+Bubble,1,1e-05,0.0,0.0,Page builders; Web frameworks
+Buffer button and social widgets,1,1e-05,0.0,0.0,Widgets
+Business Catalyst,1,1e-05,0.0,0.0,CMS
+Buyapowa,1,1e-05,0.0,0.0,Referral marketing
+Buyee,1,1e-05,0.0,0.0,Widgets
+Byscuit,1,1e-05,0.0,0.0,Cookie compliance
+CMS Made Simple,1,1e-05,0.0,0.0,CMS
+CYBERBIZ,1,1e-05,0.0,0.0,Ecommerce
+Caldera Forms,1,1e-05,0.0,0.0,WordPress plugins; Form builders
+Candid Themes Fairy,1,1e-05,0.0,0.0,WordPress themes
+Canvas LMS,1,1e-05,0.0,0.0,LMS
+Capsule CRM,1,1e-05,0.0,0.0,CRM
+Captivate.fm,1,1e-05,0.0,0.0,Widgets
+CausalFunnel,1,1e-05,0.0,0.0,Marketing automation
+Celum,1,1e-05,0.0,0.0,Digital asset management
+Chabokan,1,1e-05,0.0,0.0,PaaS
+Chameleon system,1,1e-05,0.0,0.0,CMS; Ecommerce
+Chamilo,1,1e-05,0.0,0.0,LMS
+Chaport,1,1e-05,0.0,0.0,Live chat
+ChatNode,1,1e-05,0.0,0.0,Live chat; CRM
+Chative,1,1e-05,0.0,0.0,Live chat
+Chatlio,1,1e-05,0.0,0.0,Live chat
+Chayns,1,1e-05,0.0,0.0,CMS
+Checkfront,1,1e-05,0.0,0.0,Widgets; Appointment scheduling
+CiviCRM plugins,1,1e-05,0.0,0.0,WordPress plugins
+Ckan,1,1e-05,0.0,0.0,CMS
+Clarivoy,1,1e-05,0.0,0.0,Marketing automation
+Clicktripz,1,1e-05,0.0,0.0,Advertising
+Cloudbeds,1,1e-05,0.0,0.0,Appointment scheduling
+Clutch,1,1e-05,0.0,0.0,Reviews; Widgets
+Clym,1,1e-05,0.0,0.0,Cookie compliance
+Coffee Script,1,1e-05,0.0,0.0,JavaScript frameworks; JavaScript libraries
+Colorlib Activello,1,1e-05,0.00012,0.0,WordPress themes
+Colorlib Illdy,1,1e-05,0.0,0.0,WordPress themes
+Colorlib Shapely,1,1e-05,0.0,0.0,WordPress themes
+Colorlib Sparkling,1,1e-05,0.0,0.0,WordPress themes
+Commerce Server,1,1e-05,0.0,0.0,Ecommerce
+Commerce7,1,1e-05,0.0,0.0,Ecommerce
+Connexity,1,1e-05,0.0,0.0,Marketing automation
+Constructor.io,1,1e-05,0.0,0.0,Search engines
+Cosmic,1,1e-05,0.0,0.0,CMS
+Cotonti,1,1e-05,0.0,0.0,CMS
+Covet.pics,1,1e-05,0.0,0.0,Content curation; Shopify apps
+Crayon Syntax Highlighter,1,1e-05,0.0,0.0,Widgets; WordPress plugins
+Creatium,1,1e-05,0.0,0.0,Page builders
+Crowdin,1,1e-05,0.00012,0.0,Translation
+Cryout Creations Mantra,1,1e-05,0.0,0.0,WordPress themes
+Custobar,1,1e-05,0.0,0.0,Customer data platform
+Cybersource,1,1e-05,0.0,0.0,Payment processors
+Cybot,1,1e-05,0.0,0.0,Cookie compliance
+Cylindo,1,1e-05,0.0,0.0,Augmented reality
+DISH,1,1e-05,0.0,0.0,Reservations & delivery
+DSpace,1,1e-05,0.0,0.0,DMS
+DX1,1,1e-05,0.0,0.0,CRM
+Dailymotion,1,1e-05,0.0,0.0,Video players
+Delight XR,1,1e-05,0.0,0.0,Video players
+Demandbase,1,1e-05,0.00012,0.0,Analytics; Personalisation
+Demandforce,1,1e-05,0.0,0.0,CRM
+Descartes,1,1e-05,0.0,0.0,Fulfilment
+Dialog Insight,1,1e-05,0.0,0.0,Marketing automation
+Dice,1,1e-05,0.0,0.0,Ticket booking
+Dimml,1,1e-05,0.0,0.0,Development
+Directus,1,1e-05,0.0,0.0,CMS
+Doofinder,1,1e-05,0.0,0.0,Search engines
+Drupal Commerce,1,1e-05,0.0,0.0,Ecommerce
+Duel,1,1e-05,0.0,0.0,Affiliate programs
+Dynamicweb,1,1e-05,0.0,0.0,CMS; Ecommerce
+E-monsite,1,1e-05,0.0,0.0,CMS
+EasyBroker,1,1e-05,0.0,0.0,CRM
+EasyStore,1,1e-05,0.0,0.0,Ecommerce
+Edit-in-Place,1,1e-05,0.0,0.0,Rich text editors
+Eggplant,1,1e-05,0.0,0.0,RUM
+Elliptic,1,1e-05,0.0,0.0,JavaScript libraries
+Embed PDF Viewer,1,1e-05,0.0,0.0,Widgets; WordPress plugins
+Employment Hero,1,1e-05,0.0,0.0,Recruitment & staffing
+Ensi,1,1e-05,0.0,0.0,Ecommerce
+Envolve Tech,1,1e-05,0.0,0.0,Live chat
+Estore Compare,1,1e-05,0.0,0.0,A/B Testing
+Estore Shopserve,1,1e-05,0.0,0.0,Ecommerce
+Evidence,1,1e-05,0.0,0.0,Marketing automation
+ExtJS,1,1e-05,0.0,0.0,JavaScript frameworks
+ExtendThemes EmpowerWP,1,1e-05,0.0,0.0,WordPress themes
+ExtendThemes Highlight,1,1e-05,0.0,0.0,WordPress themes
+ExtendThemes Materialis,1,1e-05,0.0,0.0,WordPress themes
+Extole,1,1e-05,0.0,0.0,Referral marketing; Loyalty & rewards
+EyeFitU,1,1e-05,0.0,0.0,Returns
+FUGU,1,1e-05,0.0,0.0,Security
+Facebook Chat Plugin,1,1e-05,0.0,0.0,Live chat
+Famewall,1,1e-05,0.0,0.0,Reviews
+Famly,1,1e-05,0.0,0.0,LMS
+FareHarbor,1,1e-05,0.0,0.0,Widgets; Appointment scheduling
+Faslet,1,1e-05,0.0,0.0,Ecommerce
+Fatsoma,1,1e-05,0.0,0.0,Ticket booking
+Fever,1,1e-05,0.00012,0.0,Ticket booking
+Fileflare,1,1e-05,0.0,0.0,Ecommerce
+Fireblade,1,1e-05,0.0,0.0,CDN
+Fireside,1,1e-05,0.0,0.0,Analytics; Media servers
+First-id,1,1e-05,0.0,0.0,Advertising
+FirstImpression.io,1,1e-05,0.0,0.0,Advertising
+Fit Analytics,1,1e-05,0.0,0.0,Personalisation
+Fittingbox,1,1e-05,0.0,0.0,Augmented reality
+Flarum,1,1e-05,0.0,0.0,Message boards
+Flazio,1,1e-05,0.0,0.0,CMS; Page builders
+FlexCMP,1,1e-05,0.0,0.0,CMS
+Flipsnack,1,1e-05,0.00012,0.0,Page builders
+Flowbox,1,1e-05,0.0,0.0,Marketing automation
+Formrun,1,1e-05,0.0,0.0,Form builders
+Forter,1,1e-05,0.00012,0.00132,Security
+Fourthwall,1,1e-05,0.0,0.0,Ecommerce
+Frames,1,1e-05,0.0,0.0,WordPress plugins
+Freemius,1,1e-05,0.0,0.0,Ecommerce
+Freespee,1,1e-05,0.0,0.0,Analytics
+Frequently Bought Together,1,1e-05,0.0,0.0,Shopify apps
+Freshteam,1,1e-05,0.0,0.0,Recruitment & staffing
+Freshworks CRM,1,1e-05,0.00012,0.0,CRM; Marketing automation; A/B Testing
+Frizbit,1,1e-05,0.0,0.0,Marketing automation
+Full Slate,1,1e-05,0.0,0.0,Appointment scheduling
+FullStory,1,1e-05,0.0,0.0,Analytics
+Fundraise Up,1,1e-05,0.0,0.0,Fundraising & donations
+FunnelCockpit,1,1e-05,0.0,0.0,Marketing automation
+Furo,1,1e-05,0.0,0.0,Documentation
+Futurio,1,1e-05,0.0,0.0,WordPress themes
+GPT AI Power,1,1e-05,0.0,0.0,WordPress plugins
+Gallery,1,1e-05,0.0,0.0,Photo galleries
+GemPages,1,1e-05,0.0,0.0,Shopify apps; Page builders
+Genesys Cloud,1,1e-05,0.0,0.0,Marketing automation; Widgets; Email
+Gentoo,1,1e-05,0.0,0.0,Operating systems
+Getback,1,1e-05,0.0,0.0,Marketing automation
+Giveffect,1,1e-05,0.0,0.0,CRM
+Go,1,1e-05,0.0,0.0,Programming languages
+Grin,1,1e-05,0.0,0.0,Marketing automation
+Groobee,1,1e-05,0.0,0.0,Personalisation
+HCL Digital Experience,1,1e-05,0.0,0.0,CMS
+HCL Domino,1,1e-05,0.0,0.0,Web servers
+HHVM,1,1e-05,0.0,0.0,Web servers
+Handsontable,1,1e-05,0.0,0.0,JavaScript libraries
+Happierleads,1,1e-05,0.0,0.0,Analytics
+Happy Returns,1,1e-05,0.0,0.0,Returns
+Hashnode,1,1e-05,0.0,0.0,Blogs
+Headway,1,1e-05,0.0,0.0,Widgets
+Hibu,1,1e-05,0.0,0.0,Marketing automation
+HikaShop,1,1e-05,0.0,0.0,Ecommerce
+History,1,1e-05,0.00012,0.0,Miscellaneous
+HotDoc,1,1e-05,0.0,0.0,Appointment scheduling
+Hotmart,1,1e-05,0.00012,0.0,Affiliate programs
+Housecall Pro,1,1e-05,0.0,0.0,Appointment scheduling
+Hund.io,1,1e-05,0.0,0.0,Issue trackers
+Hushly,1,1e-05,0.0,0.0,Marketing automation
+IPB,1,1e-05,0.0,0.0,Message boards
+IPFS,1,1e-05,0.0,0.0,Network storage
+Icegram,1,1e-05,0.0,0.0,Marketing automation; WordPress plugins
+Iconosquare,1,1e-05,0.0,0.0,Analytics
+Imweb,1,1e-05,0.0,0.0,Ecommerce
+InSyncai,1,1e-05,0.0,0.0,Live chat
+Inputflow,1,1e-05,0.0,0.0,Form builders
+Insightly CRM,1,1e-05,0.0,0.0,CRM
+Instabot,1,1e-05,0.0,0.0,Widgets; Analytics; Marketing automation; Live chat; User onboarding
+Instapage,1,1e-05,0.0,0.0,Page builders; A/B Testing; Analytics
+Iterate,1,1e-05,0.0,0.0,Surveys
+Itoris,1,1e-05,0.0,0.0,Ecommerce
+JBoss Web,1,1e-05,0.0,0.0,Web servers
+JTL Shop,1,1e-05,0.0,0.0,Ecommerce
+JUST,1,1e-05,0.0,0.0,Payment processors
+JavaScript Infovis Toolkit,1,1e-05,0.00012,0.0,JavaScript graphics
+Jeeng,1,1e-05,0.0,0.0,Personalisation
+Jimdo,1,1e-05,0.0,0.0,CMS
+Jitsi,1,1e-05,0.0,0.0,Live chat
+Join It,1,1e-05,0.0,0.0,CRM
+KKTIX,1,1e-05,0.0,0.0,Ticket booking
+Kaira Vogue,1,1e-05,0.0,0.0,WordPress themes
+Kaisa,1,1e-05,0.0,0.0,Personalisation
+Kajabi,1,1e-05,0.0,0.0,Ecommerce
+Kangle,1,1e-05,0.0,0.0,Web servers; Reverse proxies
+Kauz,1,1e-05,0.0,0.0,Live chat
+Kibo Commerce,1,1e-05,0.0,0.0,Ecommerce
+Kilatech,1,1e-05,0.0,0.0,Shopify apps
+Kiva,1,1e-05,0.0,0.0,Fundraising & donations
+Klevu,1,1e-05,0.0,0.0,Search engines
+Koha,1,1e-05,0.0,0.0,DMS
+Kooboo CMS,1,1e-05,0.0,0.0,CMS
+Kustomer,1,1e-05,0.0,0.0,Live chat; CRM
+LINE Login,1,1e-05,0.0,0.0,Authentication
+LTheme,1,1e-05,0.0,0.0,WordPress themes
+Landbot,1,1e-05,0.0,0.0,Live chat
+Leafly,1,1e-05,0.0,0.0,Ecommerce
+LearnWorlds,1,1e-05,0.0,0.0,LMS
+Letro,1,1e-05,0.0,0.0,Reviews; Content curation
+Lexer,1,1e-05,0.0,0.0,Customer data platform
+Lift,1,1e-05,0.0,0.0,Web frameworks
+Lightspeed eCom,1,1e-05,0.0,0.0,Ecommerce
+LimeSpot,1,1e-05,0.0,0.0,Personalisation
+Linguise,1,1e-05,0.0,0.0,Translation
+Liquid Web,1,1e-05,0.0,0.0,PaaS; Hosting
+Listrak,1,1e-05,0.0,0.0,Marketing automation; Customer data platform
+LiveRamp DPM,1,1e-05,0.0,0.0,Advertising
+Loja Integrada,1,1e-05,0.0,0.0,Ecommerce
+Loops,1,1e-05,0.0,0.0,Marketing automation
+Lovi,1,1e-05,0.0,0.0,Live chat
+Lua,1,1e-05,0.0,0.0,Programming languages
+Lucene,1,1e-05,0.0,0.0,Databases
+Luma,1,1e-05,0.0,0.0,Ticket booking
+MageWorx Search Autocomplete,1,1e-05,0.0,0.0,Search engines
+Mambo,1,1e-05,0.0,0.0,CMS
+Marchex,1,1e-05,0.0,0.0,Analytics
+Markate,1,1e-05,0.0,0.0,Marketing automation; CRM
+Meltwater,1,1e-05,0.0,0.0,Analytics
+MemberStack,1,1e-05,0.0,0.0,CMS
+Mention Me,1,1e-05,0.0,0.0,Referral marketing
+Menufy Online Ordering,1,1e-05,0.0,0.0,Reservations & delivery
+Merge,1,1e-05,0.0,0.0,Customer data platform
+Mermaid,1,1e-05,0.0,0.0,JavaScript graphics
+MetricsCube,1,1e-05,0.0,0.0,Analytics
+Milestone CMS,1,1e-05,0.0,0.0,CMS
+Milligram,1,1e-05,0.0,0.0,UI frameworks
+MiniOrange Login,1,1e-05,0.0,0.0,Widgets; WordPress plugins
+Misskey,1,1e-05,0.0,0.0,Message boards
+Mithril.js,1,1e-05,0.0,0.0,JavaScript frameworks
+MobX,1,1e-05,0.0,0.0,JavaScript libraries
+ModiFace,1,1e-05,0.0,0.0,Augmented reality
+Mokka,1,1e-05,0.0,0.0,Payment processors; Buy now pay later
+Mono,1,1e-05,0.0,0.0,Web frameworks
+Mopinion,1,1e-05,0.0,0.0,Issue trackers
+Mosio,1,1e-05,0.0,0.0,Surveys
+Mouse Flow,1,1e-05,0.0,0.0,Analytics
+MyLiveChat,1,1e-05,0.0,0.0,Live chat
+NEO - Omnichannel Commerce Platform,1,1e-05,0.0,0.0,Ecommerce
+NSW Design System,1,1e-05,0.00012,0.0,UI frameworks
+NTLM,1,1e-05,0.0,0.0,Security
+NVD3,1,1e-05,0.0,0.0,JavaScript graphics
+NativeForms,1,1e-05,0.0,0.0,Form builders
+Natural Intelligence,1,1e-05,0.0,0.0,Content curation
+Naver Maps,1,1e-05,0.0,0.0,Maps
+Netlify Forms,1,1e-05,0.0,0.0,Form builders
+NoFraud,1,1e-05,0.0,0.0,Security
+Nocodelytics,1,1e-05,0.0,0.0,Analytics
+Nootiz,1,1e-05,0.0,0.0,Issue trackers
+Norton Shopping Guarantee,1,1e-05,0.0,0.0,Security
+Nuvemshop,1,1e-05,0.0,0.0,Ecommerce
+OXID eShop Community Edition,1,1e-05,0.0,0.0,Ecommerce
+OXID eShop Professional Edition,1,1e-05,0.0,0.0,Ecommerce
+Oct8ne,1,1e-05,0.0,0.0,Live chat
+Octopress,1,1e-05,0.00012,0.0,Static site generator
+Octorate,1,1e-05,0.0,0.0,Reservations & delivery
+Olark,1,1e-05,0.0,0.0,Live chat
+Omacro,1,1e-05,0.0,0.0,Marketing automation
+OnSip,1,1e-05,0.0,0.0,Live chat
+OnePage Express,1,1e-05,0.0,0.0,WordPress themes
+Onicon,1,1e-05,0.0,0.0,Live chat
+Opal,1,1e-05,0.0,0.0,Development
+Open Web Analytics,1,1e-05,0.00012,0.0,Analytics
+Open edX,1,1e-05,0.00012,0.0,CMS; LMS
+OpenStreetMap,1,1e-05,0.00012,0.0,Maps
+OpenUI5,1,1e-05,0.0,0.0,JavaScript frameworks
+Opentracker,1,1e-05,0.0,0.0,Analytics
+Oracle Moat Measurement,1,1e-05,0.0,0.0,Analytics
+Oracle Web Cache,1,1e-05,0.0,0.0,Caching
+Orckestra,1,1e-05,0.0,0.0,Ecommerce
+Outfunnel,1,1e-05,0.00012,0.0,Marketing automation
+Outpush,1,1e-05,0.0,0.0,Advertising
+Overblog,1,1e-05,0.0,0.0,Blogs
+Overloop,1,1e-05,0.0,0.0,Marketing automation
+PAYTR,1,1e-05,0.0,0.0,Payment processors
+PHP-Nuke,1,1e-05,0.0,0.0,CMS
+Paessler,1,1e-05,0.0,0.0,Network devices
+Page Builder Framework,1,1e-05,0.0,0.0,WordPress themes
+PageFly,1,1e-05,0.0,0.0,Page builders
+PagineGialle,1,1e-05,0.0,0.0,CMS
+Paths.js,1,1e-05,0.0,0.0,JavaScript graphics
+Paymenter,1,1e-05,0.0,0.0,CMS; Ecommerce
+Peachs,1,1e-05,0.0,0.0,Referral marketing
+PeckaDesign Publicator,1,1e-05,0.0,0.0,Ecommerce
+Peer39,1,1e-05,0.0,0.0,Advertising
+Pelican,1,1e-05,0.0,0.0,Static site generator
+Percussion,1,1e-05,0.0,0.0,CMS
+PhotoSwipe,1,1e-05,0.0,0.0,Photo galleries; JavaScript libraries
+Piman,1,1e-05,0.00012,0.0,Accessibility
+Pinpoll,1,1e-05,0.0,0.0,Customer data platform
+Pinterest Conversion Tag,1,1e-05,0.0,0.0,Analytics
+Piperun,1,1e-05,0.0,0.0,CRM
+Piwik PRO Core,1,1e-05,0.0,0.0,Analytics
+PlentyONE,1,1e-05,0.0,0.0,Ecommerce
+Plerdy,1,1e-05,0.0,0.0,Analytics
+Pleroma,1,1e-05,0.0,0.0,Message boards
+Plum Popup,1,1e-05,0.0,0.0,Widgets
+Poper,1,1e-05,0.0,0.0,User onboarding
+Porch,1,1e-05,0.0,0.0,Miscellaneous
+Poshmark,1,1e-05,0.00012,0.0,Ecommerce
+Post Affiliate Pro,1,1e-05,0.0,0.0,Affiliate programs
+PostHog,1,1e-05,0.0,0.0,Analytics
+Potions,1,1e-05,0.0,0.0,Personalisation
+Power CRM,1,1e-05,0.0,0.0,CRM
+Powtoon,1,1e-05,0.0,0.0,Editors
+Prefix-Free,1,1e-05,0.0,0.0,Miscellaneous
+Press Customizr,1,1e-05,0.0,0.0,WordPress themes
+Pretty Damn Quick,1,1e-05,0.0,0.0,A/B Testing; Shopify apps
+Printful,1,1e-05,0.0,0.0,Personalisation
+Printify,1,1e-05,0.0,0.0,Ecommerce
+Privado,1,1e-05,0.0,0.0,Cookie compliance
+Programia,1,1e-05,0.0,0.0,Ecommerce
+ProgressBar.js,1,1e-05,0.0,0.0,JavaScript libraries
+PubGuru,1,1e-05,0.0,0.0,Advertising
+PyData Sphinx Theme,1,1e-05,0.0,0.0,Miscellaneous
+Qikify,1,1e-05,0.0,0.0,Shopify apps
+Quadran,1,1e-05,0.00012,0.0,Performance
+Quantyoo,1,1e-05,0.0,0.0,Personalisation
+Radar,1,1e-05,0.0,0.0,Geolocation
+RainLoop,1,1e-05,0.0,0.0,Webmail
+RaiseDonors,1,1e-05,0.0,0.0,Fundraising & donations
+RapidWeaver,1,1e-05,0.0,0.0,Page builders
+Raptive,1,1e-05,0.0,0.0,Advertising
+React Bricks,1,1e-05,0.0,0.0,CMS
+Real Geeks,1,1e-05,0.0,0.0,Page builders; CRM
+Recapture,1,1e-05,0.00012,0.0,Cart abandonment
+Recite Me,1,1e-05,0.0,0.0,Accessibility
+Redmine,1,1e-05,0.0,0.0,Issue trackers
+RedwoodJS,1,1e-05,0.0,0.0,JavaScript frameworks; Web frameworks
+Relap,1,1e-05,0.0,0.0,Advertising
+Replo,1,1e-05,0.0,0.0,Page builders
+ReplyBox,1,1e-05,0.0,0.0,Comment systems
+Reservio,1,1e-05,0.0,0.0,Reservations & delivery; Appointment scheduling
+Respond.io,1,1e-05,0.0,0.0,Live chat
+Resy,1,1e-05,0.0,0.0,Reservations & delivery
+Revel,1,1e-05,0.0,0.0,Web frameworks
+RevenueHunt,1,1e-05,0.0,0.0,Affiliate programs
+Richpanel,1,1e-05,0.0,0.0,CRM
+Robly,1,1e-05,0.0,0.0,Marketing automation; Email
+RockRMS,1,1e-05,0.0,0.0,CMS; Blogs; Marketing automation
+SOCi,1,1e-05,0.0,0.0,Marketing automation
+SQLite,1,1e-05,0.0,0.0,Databases
+Salesforce Marketing Cloud Account Engagement,1,1e-05,0.0,0.0,Marketing automation
+Salsify,1,1e-05,0.0,0.0,Digital asset management
+Sapper,1,1e-05,0.0,0.0,Web frameworks
+Satu,1,1e-05,0.0,0.0,Ecommerce
+ScandiPWA,1,1e-05,0.0,0.0,Ecommerce frontends
+Scayle,1,1e-05,0.0,0.0,Ecommerce
+Scientific Linux,1,1e-05,0.0,0.0,Operating systems
+ScoreApp,1,1e-05,0.0,0.0,Marketing automation
+Segment Consent Manager,1,1e-05,0.0,0.0,Cookie compliance
+Segmetrics,1,1e-05,0.0,0.0,Customer data platform
+Seline,1,1e-05,0.0,0.0,Analytics
+Sendlane,1,1e-05,0.0,0.0,Marketing automation
+Sentara,1,1e-05,0.0,0.0,Miscellaneous
+SevenRooms,1,1e-05,0.0,0.0,Widgets; Appointment scheduling
+Shapo,1,1e-05,0.0,0.0,Reviews
+Sheet Monkey,1,1e-05,0.0,0.0,Form builders
+Shelf,1,1e-05,0.0,0.0,Web server extensions
+Shine Commerce,1,1e-05,0.0,0.0,Ecommerce
+Signals,1,1e-05,0.0,0.0,Recruitment & staffing
+Simplero,1,1e-05,0.0,0.0,Marketing automation
+SimplexNoise.js,1,1e-05,0.0,0.0,JavaScript libraries
+Sinatra,1,1e-05,0.0,0.0,WordPress themes
+Sirv,1,1e-05,0.0,0.0,Widgets
+SiteVibes,1,1e-05,0.0,0.0,Analytics
+SiteW,1,1e-05,0.0,0.0,Page builders
+Sitecore Engagement Cloud,1,1e-05,0.0,0.0,Customer data platform
+SixCMS,1,1e-05,0.0,0.0,CMS
+Skio,1,1e-05,0.0,0.0,Shopify apps
+Slate,1,1e-05,0.0,0.0,CRM
+Smaily,1,1e-05,0.0,0.0,Marketing automation
+Smart Analytics,1,1e-05,0.0,0.0,Marketing automation
+SmartHint,1,1e-05,0.0,0.0,Personalisation
+Smartling,1,1e-05,0.0,0.0,Translation
+Smartlook,1,1e-05,0.0,0.0,Analytics
+Smile,1,1e-05,0.0,0.0,Loyalty & rewards
+Smootify,1,1e-05,0.0,0.0,Ecommerce
+SmtpJS,1,1e-05,0.0,0.0,Email
+SmugMug,1,1e-05,0.00012,0.0,Photo galleries
+SnapSea,1,1e-05,0.0,0.0,Content curation
+Snipcart,1,1e-05,0.0,0.0,Ecommerce
+Solr,1,1e-05,0.0,0.0,Databases
+Sorry,1,1e-05,0.0,0.0,Widgets
+Sortable,1,1e-05,0.0,0.0,Advertising
+Spektrix,1,1e-05,0.0,0.0,CRM
+Spree,1,1e-05,0.0,0.0,Ecommerce
+Sprig plugin,1,1e-05,0.0,0.0,Miscellaneous
+SquadUP,1,1e-05,0.0,0.0,Ticket booking
+Statically,1,1e-05,0.0,0.0,CDN
+Stay22,1,1e-05,0.00012,0.0,Ticket booking; Affiliate programs
+Store Vantage,1,1e-05,0.0,0.0,CRM
+Storeden,1,1e-05,0.0,0.0,Ecommerce
+Storefront UI,1,1e-05,0.0,0.0,UI frameworks
+Storeify Store Locator,1,1e-05,0.0,0.0,Maps
+StorifyMe,1,1e-05,0.0,0.0,Widgets
+Streamlit,1,1e-05,0.0,0.0,Web frameworks
+StyleSeat,1,1e-05,0.0,0.0,Appointment scheduling
+Sublime,1,1e-05,0.0,0.0,Advertising
+Subscribfy,1,1e-05,0.0,0.0,CRM
+SugarJS,1,1e-05,0.0,0.0,JavaScript libraries
+Sulu,1,1e-05,0.0,0.0,CMS
+Surge,1,1e-05,0.00012,0.0,Static site generator
+Swagger UI,1,1e-05,0.00012,0.0,Documentation
+Synology DiskStation,1,1e-05,0.0,0.0,Network storage
+Systeme.io,1,1e-05,0.0,0.0,Marketing automation
+TRISOshop,1,1e-05,0.0,0.0,Ecommerce
+Tagalys,1,1e-05,0.0,0.0,Personalisation
+Tagboard,1,1e-05,0.00012,0.0,Content curation
+TeamSystem Commerce,1,1e-05,0.0,0.0,Ecommerce
+Teeinblue,1,1e-05,0.0,0.0,Personalisation
+Terminus,1,1e-05,0.0,0.0,Marketing automation
+TestFreaks,1,1e-05,0.0,0.0,Reviews
+Theme Horse NewsCard,1,1e-05,0.0,0.0,WordPress themes
+Theme Vision Agama,1,1e-05,0.0,0.0,WordPress themes
+ThemeZee Wellington,1,1e-05,0.0,0.0,WordPress themes
+Themeansar Newsberg,1,1e-05,0.0,0.0,WordPress themes
+ThemezHut Bam,1,1e-05,0.0,0.0,WordPress themes
+Thimatic,1,1e-05,0.0,0.0,Reviews; Shopify apps
+Things Solver,1,1e-05,0.0,0.0,Personalisation
+Thought Industries,1,1e-05,0.0,0.0,LMS
+ThoughtMetric,1,1e-05,0.0,0.0,Marketing automation
+TicketSpice,1,1e-05,0.0,0.0,Ticket booking
+Timepad,1,1e-05,0.0,0.0,Ticket booking
+Tinycon,1,1e-05,0.0,0.0,JavaScript libraries; UI frameworks
+Totara,1,1e-05,0.0,0.0,LMS
+Trac,1,1e-05,0.00012,0.0,Issue trackers
+TradingView,1,1e-05,0.0,0.0,JavaScript graphics
+TravelPayouts,1,1e-05,0.0,0.0,Affiliate programs
+Trinity Audio,1,1e-05,0.0,0.0,Widgets
+Trumba,1,1e-05,0.0,0.0,Appointment scheduling
+TryNow,1,1e-05,0.0,0.0,Buy now pay later
+Twenty Ten,1,1e-05,0.0,0.0,WordPress themes
+Twenty Twenty-Four,1,1e-05,0.0,0.0,WordPress themes
+Twenty Twenty-Three,1,1e-05,0.0,0.0,WordPress themes
+Twiago,1,1e-05,0.0,0.0,Advertising
+Twingle,1,1e-05,0.0,0.0,Fundraising & donations
+Ultimate Bulletin Board,1,1e-05,0.0,0.0,Message boards
+Ultimate Tables,1,1e-05,0.0,0.0,WordPress plugins
+Umso,1,1e-05,0.0,0.0,Page builders
+Unas,1,1e-05,0.0,0.0,Ecommerce
+UpSellit,1,1e-05,0.0,0.0,Cart abandonment
+Uptain,1,1e-05,0.0,0.0,Cart abandonment
+Urllo,1,1e-05,0.00012,0.0,Reverse proxies
+Useberry,1,1e-05,0.0,0.0,Analytics
+UserZoom,1,1e-05,0.0,0.0,A/B Testing; Analytics
+Userlink,1,1e-05,0.0,0.0,Live chat
+Vaadin,1,1e-05,0.0,0.0,Web frameworks
+Vanilla,1,1e-05,0.0,0.0,Message boards
+Velaro,1,1e-05,0.0,0.0,Live chat
+Venyoo,1,1e-05,0.0,0.0,Live chat
+VergeCloud,1,1e-05,0.0,0.0,CDN
+Vidora,1,1e-05,0.0,0.0,Analytics
+Vioma,1,1e-05,0.0,0.0,Marketing automation
+Virtuoso,1,1e-05,0.0,0.0,Databases
+Viskan,1,1e-05,0.0,0.0,Ecommerce
+Visx,1,1e-05,0.0,0.0,JavaScript graphics
+Vox Media,1,1e-05,0.0,0.0,CMS
+VuFind,1,1e-05,0.0,0.0,Search engines
+W3Counter,1,1e-05,0.0,0.0,Analytics
+WAR.PE,1,1e-05,0.0,0.0,Security
+WEN Themes Education Hub,1,1e-05,0.0,0.0,WordPress themes
+WP Portfolio,1,1e-05,0.0,0.0,WordPress plugins
+WP Puzzle Basic,1,1e-05,0.0,0.0,WordPress themes
+Wallkit,1,1e-05,0.0,0.0,Payment processors
+Web3Forms,1,1e-05,0.0,0.0,Form builders
+WebAssembly,1,1e-05,0.0,0.0,Programming languages
+WebEngage,1,1e-05,0.0,0.0,Marketing automation; Personalisation
+WebFactory Maintenance,1,1e-05,0.0,0.0,WordPress plugins
+Weblate,1,1e-05,0.0,0.0,Translation
+Webtrends,1,1e-05,0.0,0.0,Analytics
+Wipe Analytics,1,1e-05,0.0,0.0,Analytics
+Wise Agent,1,1e-05,0.0,0.0,CRM
+Wodify,1,1e-05,0.0,0.0,CRM
+WordAds,1,1e-05,0.0,0.0,Advertising
+WorldPay,1,1e-05,0.0,0.0,Payment processors
+WotNot,1,1e-05,0.0,0.0,Live chat
+WuBook,1,1e-05,0.0,0.0,Reservations & delivery
+Xanario,1,1e-05,0.0,0.0,Ecommerce
+Xsolla,1,1e-05,0.0,0.0,Payment processors
+Yahoo! Ecommerce,1,1e-05,0.0,0.0,Ecommerce
+Yampi Checkout,1,1e-05,0.0,0.0,Payment processors
+Yampi Virtual store,1,1e-05,0.0,0.0,Ecommerce
+Yapla,1,1e-05,0.0,0.0,Fundraising & donations
+Yaws,1,1e-05,0.0,0.0,Web servers
+Yett,1,1e-05,0.0,0.0,Cookie compliance
+Yomdel,1,1e-05,0.0,0.0,Live chat
+Yotpo Subscriptions,1,1e-05,0.0,0.0,Shopify apps
+Yuno,1,1e-05,0.0,0.0,Payment processors
+Zadarma,1,1e-05,0.0,0.0,Webmail
+Zanox,1,1e-05,0.0,0.0,Advertising
+Zeabur,1,1e-05,0.0,0.0,PaaS
+Zen Cart,1,1e-05,0.0,0.0,Ecommerce
+Zendesk Chat,1,1e-05,0.0,0.0,Live chat
+Zenoti,1,1e-05,0.0,0.0,Appointment scheduling
+Zenvia,1,1e-05,0.0,0.0,Live chat
+Ziadah,1,1e-05,0.0,0.0,Ecommerce; Marketing automation
+ZipWP,1,1e-05,0.0,0.0,Page builders
+Zoho Sites,1,1e-05,0.0,0.0,Page builders
+Zola,1,1e-05,0.0,0.0,Static site generator
+aThemes Airi,1,1e-05,0.0,0.0,WordPress themes
+aThemes Hiero,1,1e-05,0.0,0.0,WordPress themes
+commercetools,1,1e-05,0.0,0.0,Ecommerce
+core-js,1,1e-05,0.0,0.0,JavaScript libraries
+db-ip,1,1e-05,0.0,0.0,Geolocation
+digidip,1,1e-05,0.0,0.0,Affiliate programs
+eBay Partner Network,1,1e-05,0.0,0.0,Affiliate programs; Referral marketing
+ef.js,1,1e-05,0.0,0.0,JavaScript frameworks
+ezyVet,1,1e-05,0.0,0.0,Appointment scheduling
+git,1,1e-05,0.0,0.0,Development
+iAdvize,1,1e-05,0.0,0.0,Live chat
+ikiwiki,1,1e-05,0.0,0.0,Wikis
+ipify,1,1e-05,0.00012,0.0,Geolocation
+iugu,1,1e-05,0.0,0.0,Payment processors
+jqPlot,1,1e-05,0.0,0.0,JavaScript graphics
+mini_httpd,1,1e-05,0.0,0.0,Web servers
+opentelemetry,1,1e-05,0.0,0.0,Analytics
+phpSQLiteCMS,1,1e-05,0.0,0.0,CMS
+phpwind,1,1e-05,0.0,0.0,CMS; Message boards
+punBB,1,1e-05,0.0,0.0,Message boards
+simploCMS,1,1e-05,0.0,0.0,CMS
+vFairs,1,1e-05,0.0,0.0,Ticket booking
+webEdition,1,1e-05,0.0,0.0,CMS
+wetter.com,1,1e-05,0.00012,0.0,Widgets
