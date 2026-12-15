@@ -59,7 +59,6 @@ Envoy,1724,0.02053,0.03278,0.06349,Reverse proxies
 Google Cloud,1709,0.02035,0.0279,0.03307,IaaS
 WhatsApp Business Chat,1670,0.01988,0.00804,0.00529,Live chat
 Vercel,1651,0.01966,0.02145,0.0291,PaaS
-Max Mega Menu,1624,0.01934,0.01267,0.01058,Widgets; WordPress plugins
 Yoast SEO Premium,1605,0.01911,0.01681,0.01455,SEO
 LiteSpeed Cache,1555,0.01851,0.01109,0.00397,Caching; WordPress plugins
 Litespeed Cache,1546,0.01841,0.01097,0.00397,Caching; WordPress plugins
@@ -322,7 +321,6 @@ DigitalOcean Spaces,112,0.00133,0.00049,0.0,CDN; IaaS
 Contentstack,111,0.00132,0.00122,0.00132,CMS
 UNIX,110,0.00131,0.00097,0.0,Operating systems
 Brightspot,109,0.0013,0.00122,0.00132,CMS
-Matter.js,109,0.0013,0.00024,0.0,JavaScript libraries
 Tiny Slider,108,0.00129,0.00097,0.0,JavaScript libraries
 Google Pay,107,0.00127,0.0,0.0,Payment processors
 Draftpress HFCM,106,0.00126,0.00085,0.00132,WordPress plugins
