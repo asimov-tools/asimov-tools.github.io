@@ -149,8 +149,8 @@
    "day": "2026-12-16",
    "shopify": {
     "live": 2917,
-    "private": 1538,
-    "new": 4467
+    "private": 1539,
+    "new": 4468
    },
    "squarespace": {
     "live": 565,
@@ -161,42 +161,6 @@
     "live": 585,
     "private": 0,
     "new": 591
-   }
-  },
-  {
-   "day": "2026-12-17",
-   "shopify": {
-    "live": 916,
-    "private": 450,
-    "new": 1371
-   },
-   "squarespace": {
-    "live": 193,
-    "private": 81,
-    "new": 279
-   },
-   "wix": {
-    "live": 140,
-    "private": 0,
-    "new": 141
-   }
-  },
-  {
-   "day": "2026-12-22",
-   "shopify": {
-    "live": 81,
-    "private": 39,
-    "new": 120
-   },
-   "squarespace": {
-    "live": 11,
-    "private": 7,
-    "new": 18
-   },
-   "wix": {
-    "live": 16,
-    "private": 0,
-    "new": 16
    }
   }
  ]
