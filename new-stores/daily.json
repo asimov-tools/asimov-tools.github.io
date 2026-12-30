@@ -180,6 +180,24 @@
     "private": 0,
     "new": 140
    }
+  },
+  {
+   "day": "2026-12-29",
+   "shopify": {
+    "live": 2952,
+    "private": 1614,
+    "new": 4573
+   },
+   "squarespace": {
+    "live": 651,
+    "private": 339,
+    "new": 1004
+   },
+   "wix": {
+    "live": 475,
+    "private": 0,
+    "new": 479
+   }
   }
  ]
 }
